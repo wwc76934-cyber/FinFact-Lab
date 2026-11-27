@@ -1,0 +1,58 @@
+[
+  {
+    "issuer": "000561",
+    "report_year": 2019,
+    "pdf_url": "https://static.cninfo.com.cn/finalpage/2020-04-11/1207482530.PDF",
+    "pdf_path": "data/raw/fenghuo-2019-summary.pdf",
+    "pdf_sha256": "85492d8b7d1863169ecaf6b4909d6f1917acde6d27e43826d788171ac17aaf3c",
+    "pdf_page": 2,
+    "metric": "加权平均净资产收益率",
+    "current_column": "6.38%",
+    "qa_id": 70,
+    "question": "2019年加权平均净资产收益率是多少",
+    "answer": "烽火电子公司2019年加权平均净资产收益率为6.38%。",
+    "row_text": "加权平均净资产收益率 6.38% 6.54% 下降了0.16个百分点 5.77%"
+  },
+  {
+    "issuer": "000561",
+    "report_year": 2020,
+    "pdf_url": "https://static.cninfo.com.cn/finalpage/2021-04-09/1209656999.PDF",
+    "pdf_path": "data/raw/fenghuo-2020-full.pdf",
+    "pdf_sha256": "6f5f317651b3125c1c4062a83bb8fb079cf4bb243e8b1469274cc6fa2884bed8",
+    "pdf_page": 7,
+    "metric": "加权平均净资产收益率",
+    "current_column": "6.36%",
+    "qa_id": 71,
+    "question": "2020年加权平均净资产收益率是多少",
+    "answer": "烽火电子公司2020年加权平均净资产收益率为6.36%。",
+    "row_text": "加权平均净资产收益率 6.36% 6.38% 7.76% 6.54% 6.54%"
+  },
+  {
+    "issuer": "000561",
+    "report_year": 2021,
+    "pdf_url": "https://static.cninfo.com.cn/finalpage/2022-04-16/1212943596.PDF",
+    "pdf_path": "data/raw/fenghuo-2021-summary.pdf",
+    "pdf_sha256": "64cbd5cbb7f0059f25b6c8539f528e605517a92bafa751e939913eec6d7989b0",
+    "pdf_page": 2,
+    "metric": "加权平均净资产收益率",
+    "current_column": "6.79%",
+    "qa_id": 72,
+    "question": "2021年加权平均净资产收益率是多少",
+    "answer": "烽火电子公司2021年加权平均净资产收益率为6.79%。",
+    "row_text": "加权平均净资产收益率 6.79% 6.36% 7.76%"
+  },
+  {
+    "issuer": "000561",
+    "report_year": 2022,
+    "pdf_url": "https://static.cninfo.com.cn/finalpage/2023-04-12/1216382408.PDF",
+    "pdf_path": "data/raw/fenghuo-2022-full.pdf",
+    "pdf_sha256": "be9bef33ee8d5df5cd74c14bd01c089a5a583cd2b2a436ce1edf2754623cfdec",
+    "pdf_page": 8,
+    "metric": "加权平均净资产收益率",
+    "current_column": "5.57%",
+    "qa_id": 73,
+    "question": "2022年加权平均净资产收益率是多少",
+    "answer": "烽火电子公司2022年加权平均净资产收益率为5.57%。",
+    "row_text": "加权平均净资产收益率 5.57% 6.79%下降1.22个百分点 6.36%"
+  }
+]

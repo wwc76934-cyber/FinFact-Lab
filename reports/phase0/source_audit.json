@@ -1,0 +1,308 @@
+{
+  "members": {
+    "train.jsonl": 18244,
+    "test.jsonl": 800
+  },
+  "event_types": {
+    "破产清算": 4612,
+    "股权质押": 5332,
+    "股权冻结": 2388,
+    "重大资产损失": 2905,
+    "重大安全事故": 721,
+    "股东减持": 15707,
+    "重大对外赔付": 816,
+    "股东增持": 2429,
+    "高层死亡": 565
+  },
+  "top_level_fields": {
+    "content": 19044,
+    "doc_id": 4696,
+    "events": 19044,
+    "event_type": 1283
+  },
+  "argument_rates": {
+    "破产清算/公司名称": {
+      "present": 4607,
+      "nonempty": 4607,
+      "literal_in_content": 4594
+    },
+    "破产清算/公告时间": {
+      "present": 4549,
+      "nonempty": 4416,
+      "literal_in_content": 3561
+    },
+    "股权质押/接收方": {
+      "present": 5312,
+      "nonempty": 4900,
+      "literal_in_content": 4384
+    },
+    "股权质押/质押开始日期": {
+      "present": 5332,
+      "nonempty": 3552,
+      "literal_in_content": 2400
+    },
+    "股权质押/质押方": {
+      "present": 5103,
+      "nonempty": 4977,
+      "literal_in_content": 4900
+    },
+    "股权质押/质押结束日期": {
+      "present": 5208,
+      "nonempty": 1964,
+      "literal_in_content": 1524
+    },
+    "股权质押/质押金额": {
+      "present": 5324,
+      "nonempty": 5120,
+      "literal_in_content": 5008
+    },
+    "股权冻结/冻结开始日期": {
+      "present": 2388,
+      "nonempty": 1854,
+      "literal_in_content": 1438
+    },
+    "股权冻结/冻结结束日期": {
+      "present": 2388,
+      "nonempty": 761,
+      "literal_in_content": 642
+    },
+    "股权冻结/冻结金额": {
+      "present": 2388,
+      "nonempty": 2111,
+      "literal_in_content": 2101
+    },
+    "股权冻结/被冻结股东": {
+      "present": 2387,
+      "nonempty": 2327,
+      "literal_in_content": 2287
+    },
+    "重大资产损失/公司名称": {
+      "present": 2903,
+      "nonempty": 2903,
+      "literal_in_content": 2898
+    },
+    "重大资产损失/公告时间": {
+      "present": 2842,
+      "nonempty": 2803,
+      "literal_in_content": 2563
+    },
+    "重大资产损失/其他损失": {
+      "present": 2442,
+      "nonempty": 279,
+      "literal_in_content": 241
+    },
+    "重大资产损失/损失金额": {
+      "present": 2671,
+      "nonempty": 2451,
+      "literal_in_content": 2419
+    },
+    "重大安全事故/公司名称": {
+      "present": 720,
+      "nonempty": 720,
+      "literal_in_content": 706
+    },
+    "重大安全事故/公告时间": {
+      "present": 705,
+      "nonempty": 701,
+      "literal_in_content": 666
+    },
+    "破产清算/受理法院": {
+      "present": 4221,
+      "nonempty": 3915,
+      "literal_in_content": 3775
+    },
+    "破产清算/裁定时间": {
+      "present": 3902,
+      "nonempty": 2883,
+      "literal_in_content": 2182
+    },
+    "股东减持/减持开始日期": {
+      "present": 15707,
+      "nonempty": 15205,
+      "literal_in_content": 10379
+    },
+    "股东减持/减持的股东": {
+      "present": 15707,
+      "nonempty": 15687,
+      "literal_in_content": 15442
+    },
+    "股东减持/减持金额": {
+      "present": 15656,
+      "nonempty": 15238,
+      "literal_in_content": 15173
+    },
+    "重大对外赔付/公司名称": {
+      "present": 809,
+      "nonempty": 809,
+      "literal_in_content": 807
+    },
+    "重大对外赔付/公告时间": {
+      "present": 813,
+      "nonempty": 785,
+      "literal_in_content": 703
+    },
+    "重大对外赔付/赔付对象": {
+      "present": 781,
+      "nonempty": 733,
+      "literal_in_content": 717
+    },
+    "重大对外赔付/赔付金额": {
+      "present": 774,
+      "nonempty": 724,
+      "literal_in_content": 693
+    },
+    "股东增持/增持金额": {
+      "present": 2429,
+      "nonempty": 2393,
+      "literal_in_content": 2376
+    },
+    "股东增持/增持开始日期": {
+      "present": 2429,
+      "nonempty": 2401,
+      "literal_in_content": 1834
+    },
+    "股东增持/增持的股东": {
+      "present": 2429,
+      "nonempty": 2429,
+      "literal_in_content": 2423
+    },
+    "重大安全事故/伤亡人数": {
+      "present": 425,
+      "nonempty": 274,
+      "literal_in_content": 263
+    },
+    "重大安全事故/其他影响": {
+      "present": 288,
+      "nonempty": 93,
+      "literal_in_content": 89
+    },
+    "破产清算/公司行业": {
+      "present": 2645,
+      "nonempty": 192,
+      "literal_in_content": 190
+    },
+    "重大安全事故/损失金额": {
+      "present": 341,
+      "nonempty": 161,
+      "literal_in_content": 158
+    },
+    "高层死亡/高层职务": {
+      "present": 557,
+      "nonempty": 556,
+      "literal_in_content": 555
+    },
+    "高层死亡/公司名称": {
+      "present": 565,
+      "nonempty": 565,
+      "literal_in_content": 565
+    },
+    "高层死亡/高层人员": {
+      "present": 564,
+      "nonempty": 564,
+      "literal_in_content": 564
+    },
+    "高层死亡/死亡/失联时间": {
+      "present": 390,
+      "nonempty": 389,
+      "literal_in_content": 374
+    },
+    "高层死亡/死亡年龄": {
+      "present": 188,
+      "nonempty": 50,
+      "literal_in_content": 50
+    }
+  },
+  "quality": {
+    "with_stock_code": 17778,
+    "with_br": 16410
+  },
+  "chars": {
+    "0": 77,
+    "0.25": 1150,
+    "0.5": 1774,
+    "0.75": 2753,
+    "0.95": 5989,
+    "1": 43249
+  },
+  "qwen_tokens": {
+    "0": 41,
+    "0.25": 768,
+    "0.5": 1201,
+    "0.75": 1864,
+    "0.95": 3993,
+    "1": 33139
+  },
+  "over_512": 16383,
+  "missing_doc_id": 14348,
+  "duplicate_doc_ids": 0,
+  "duplicate_event_ids": 0,
+  "duplicate_normalized_rows": 37,
+  "cross_upstream_exact": 9,
+  "member_md5": {
+    "test.jsonl": "0d3023765b97fa1ac8b920e2c8a8bde2",
+    "train.jsonl": "bdead34ccc0a55581d811ee15a79ba4a"
+  },
+  "finmteb": {
+    "corpus": {
+      "rows": 168,
+      "fields": [
+        "_id",
+        "text",
+        "title"
+      ],
+      "parquet_matches_viewer": true
+    },
+    "queries": {
+      "rows": 61,
+      "fields": [
+        "_id",
+        "text"
+      ],
+      "parquet_matches_viewer": true
+    },
+    "default": {
+      "rows": 168,
+      "fields": [
+        "query-id",
+        "corpus-id",
+        "score"
+      ],
+      "parquet_matches_viewer": true
+    },
+    "bad_qrels": 107,
+    "missing_query_rows": 107,
+    "missing_corpus_rows": 0,
+    "truncated_rows": 0,
+    "exact_docfee_matches": 0
+  },
+  "cfqa_gan": {
+    "cfqa-company-train.json": 7250,
+    "cfqa-company-test.json": 2100
+  },
+  "cfqa_zhu": {
+    "rows": 500,
+    "nonempty_answer": 249,
+    "distinct_filename": 64
+  },
+  "sha256": {
+    "cfqa-company-test.json": "e4c08332a1f6aada430ac94fe62106fd557c3d80cd68c495118412bb7704bc7d",
+    "cfqa-company-train.json": "67c13264ed20601f4ace8004d575fb7e0b504a883d17fdb373c90deaa8c461da",
+    "cfqa-zhu-500.json": "85a79c53431fb54d59522149a7e1a789510cc954f90964db38a4bded78bc487a",
+    "DFREE_dataset.zip": "45ac781ae7b8e403a6b8f9cfc5729baf69d1d481cb8b068b889971305e651c23",
+    "DocFEE-ea50c0f.zip": "c1e9db7490216a24454a4def9c8981223a2093540378dd5421e5f9552f72abf1",
+    "fenghuo-2019-summary.pdf": "85492d8b7d1863169ecaf6b4909d6f1917acde6d27e43826d788171ac17aaf3c",
+    "fenghuo-2020-full.pdf": "6f5f317651b3125c1c4062a83bb8fb079cf4bb243e8b1469274cc6fa2884bed8",
+    "fenghuo-2021-summary.pdf": "64cbd5cbb7f0059f25b6c8539f528e605517a92bafa751e939913eec6d7989b0",
+    "fenghuo-2022-full.pdf": "be9bef33ee8d5df5cd74c14bd01c089a5a583cd2b2a436ce1edf2754623cfdec",
+    "finmteb-disc\\corpus-0.json": "9a48425220327fa4565ef3a50ccd5fc3bbec8d771f9c81cfe91090b443020979",
+    "finmteb-disc\\corpus-100.json": "42ed16a8d963f1f0d91f2680bc1129a17b662dfa295a65dcdf27d9faa44e55bf",
+    "finmteb-disc\\corpus.parquet": "dbd00b91dce297592e1e8c75fff22011b6abbce1fcda35374ea9dd11d8297b49",
+    "finmteb-disc\\data.parquet": "50277d962edccef445980bff977765d3e06e530f86f1bc3572089bd45ce70b3d",
+    "finmteb-disc\\default-0.json": "cc1d2cb6846ede3c41096b0a77fc5868ba72778bd88b8cb5594b1501fc98004f",
+    "finmteb-disc\\default-100.json": "d2c09c83751613f89684391ed39f5417b8ad60fcdd8e99b9b6c8d9d3dba8a32a",
+    "finmteb-disc\\queries-0.json": "901df5545e19c180a48192ac57d10c7a745500f49e1c236da31ed859580cd5e2",
+    "finmteb-disc\\queries.parquet": "9fdb1ad8fafc48d378b152b19827d856be35ad02a7b6ff9e3bc400a0eca1e0a2",
+    "haozhi-2021-046.pdf": "8784d25e98199f981a2d3d464e54c8473e719955a70fa7a5bf798ec329f96e1a",
+    "qwen-tokenizer.json": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+  }
+}

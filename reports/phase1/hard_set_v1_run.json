@@ -1,0 +1,146 @@
+{
+  "manifest_sha256": "911d86cdb2cae959c940c86822a375b7dc13b5af6ffc437dfe5dba267931c877",
+  "dataset_sha256": "9312d2612a18c735f7bd2877d97c616059e6f111bcf379117c22fbe2e90bf2cc",
+  "scoring_script_sha256": "9e4496b4a105d401e8f0aced0760f63dfa3da91293544fd180030e5f77479792",
+  "rules_sha256": "61926ae6251425b165ce420033218cf33ba18e2215a3b6acc8b12759aa88a1cd",
+  "device": "cpu",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "python": "3.12.0",
+  "total_groups": 120,
+  "partition_sizes": {
+    "dev": 25,
+    "test": 95
+  },
+  "ordering": "candidate text hash, query reused for second candidate, no disk I/O in timed loop",
+  "test_counterfactual": "synthetic swapped query, candidate ordering required to flip",
+  "published_utc": "2026-11-27T02:35:36.117488+00:00",
+  "costs": {
+    "B03/dev": {
+      "candidate_pairs": 50,
+      "median_end_to_end_ms": 0.05020000389777124,
+      "total_end_to_end_s": 0.0029248999198898673,
+      "max_tokens": null,
+      "input_encodings": 0,
+      "median_scoring_ms": {
+        "B03": 0.008700008038431406
+      },
+      "b03_full_parse_counts": [
+        25,
+        0,
+        0
+      ],
+      "repo": null,
+      "started_utc": "2026-11-27T02:32:04.688233+00:00"
+    },
+    "B03/test": {
+      "candidate_pairs": 190,
+      "median_end_to_end_ms": 0.05185000190977007,
+      "total_end_to_end_s": 0.012089499912690371,
+      "max_tokens": null,
+      "input_encodings": 0,
+      "median_scoring_ms": {
+        "B03": 0.010449992259964347
+      },
+      "b03_full_parse_counts": [
+        95,
+        0,
+        0
+      ],
+      "repo": null,
+      "started_utc": "2026-11-27T02:32:04.688233+00:00"
+    },
+    "B03/all": {
+      "candidate_pairs": 240,
+      "median_end_to_end_ms": 0.05185000190977007,
+      "total_end_to_end_s": 0.015014399832580239,
+      "max_tokens": null,
+      "input_encodings": 0,
+      "median_scoring_ms": {
+        "B03": 0.010449992259964347
+      },
+      "b03_full_parse_counts": [
+        120,
+        0,
+        0
+      ],
+      "repo": null,
+      "started_utc": "2026-11-27T02:32:04.688233+00:00"
+    },
+    "BGE/dev": {
+      "candidate_pairs": 50,
+      "median_end_to_end_ms": 557.8802000090946,
+      "total_end_to_end_s": 30.614816100045573,
+      "max_tokens": 50,
+      "input_encodings": 100,
+      "median_scoring_ms": {
+        "B05": 0.04104999243281782,
+        "B06": 0.21030001516919583
+      },
+      "b03_full_parse_counts": null,
+      "repo": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "checkpoint_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "dtype": "float32",
+      "batch": 1,
+      "threads": 4,
+      "torch": "2.6.0+cpu",
+      "transformers": "4.53.3",
+      "load_s": 7.2684166000108235,
+      "max_tokens_no_truncation": 256,
+      "task": null,
+      "started_utc": "2026-11-27T02:32:24.066465+00:00"
+    },
+    "BGE/test": {
+      "candidate_pairs": 190,
+      "median_end_to_end_ms": 624.1761999990558,
+      "total_end_to_end_s": 111.71830630011391,
+      "max_tokens": 50,
+      "input_encodings": 380,
+      "median_scoring_ms": {
+        "B05": 0.0381499994546175,
+        "B06": 0.19444999634288251
+      },
+      "b03_full_parse_counts": null,
+      "repo": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "checkpoint_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "dtype": "float32",
+      "batch": 1,
+      "threads": 4,
+      "torch": "2.6.0+cpu",
+      "transformers": "4.53.3",
+      "load_s": 7.2684166000108235,
+      "max_tokens_no_truncation": 256,
+      "task": null,
+      "started_utc": "2026-11-27T02:32:24.066465+00:00"
+    },
+    "BGE/all": {
+      "candidate_pairs": 240,
+      "median_end_to_end_ms": 624.1761999990558,
+      "total_end_to_end_s": 142.33312240015948,
+      "max_tokens": 50,
+      "input_encodings": 480,
+      "median_scoring_ms": {
+        "B05": 0.03855000250041485,
+        "B06": 0.1960500085260719
+      },
+      "b03_full_parse_counts": null,
+      "repo": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "checkpoint_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "dtype": "float32",
+      "batch": 1,
+      "threads": 4,
+      "torch": "2.6.0+cpu",
+      "transformers": "4.53.3",
+      "load_s": 7.2684166000108235,
+      "max_tokens_no_truncation": 256,
+      "task": null,
+      "started_utc": "2026-11-27T02:32:24.066465+00:00"
+    }
+  },
+  "output_sha256": {
+    "hard_set_v1_results.csv": "8bbc4fb749d2c0d2608a6f934332c258c82dccda2b2b300ab482d7a61573c47d",
+    "hard_set_v1_pairs.csv": "1d83938dbe756269d8453dd6667fe04814335b81d46c2676ce366bcfa07281d1"
+  }
+}

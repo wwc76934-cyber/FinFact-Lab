@@ -1,0 +1,17 @@
+{
+  "pytest_stdout": "...............................                                          [100%]\n31 passed in 7.54s",
+  "baseline_replay_byte_equal": {
+    "baseline_results.csv": true,
+    "pair_scores.csv": true,
+    "year_ablation_pairs.csv": true
+  },
+  "relative_links_checked": 27,
+  "phase0_and_review_git_status": "",
+  "result_table_rows": 112,
+  "models_with_null_scores": [
+    "B04",
+    "B05",
+    "B06",
+    "B07"
+  ]
+}

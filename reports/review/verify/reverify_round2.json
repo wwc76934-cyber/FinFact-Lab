@@ -1,0 +1,110 @@
+{
+  "cpu_run_sha256_count": 16,
+  "cpu_run_disk_mismatches": {},
+  "cpu_run_commit_75473fa5_mismatches": {
+    "src/finfact_lab/__init__.py": "NOT_IN_COMMIT",
+    "src/finfact_lab/audit.py": "NOT_IN_COMMIT",
+    "src/finfact_lab/build.py": "NOT_IN_COMMIT",
+    "src/finfact_lab/checks.py": "NOT_IN_COMMIT",
+    "src/finfact_lab/fetch.py": "NOT_IN_COMMIT",
+    "src/finfact_lab/schema.py": "NOT_IN_COMMIT",
+    "src/finfact_lab/sources.py": "NOT_IN_COMMIT",
+    "tests/test_phase0.py": "NOT_IN_COMMIT",
+    "data/manifests/phase0_sources.json": "NOT_IN_COMMIT",
+    "pyproject.toml": "NOT_IN_COMMIT",
+    "reports/phase0/pilot_audit.json": "NOT_IN_COMMIT",
+    "reports/phase0/source_audit.json": "NOT_IN_COMMIT",
+    "reports/phase0/docfee_spotcheck.json": "NOT_IN_COMMIT",
+    "reports/phase0/pytest.txt": "NOT_IN_COMMIT"
+  },
+  "checks_stdout_equals_pilot_audit_json": true,
+  "new_keys_present": {
+    "selected_annual_answers": 308,
+    "cross_split_near_annual_answer": 0
+  },
+  "relative_links_checked": 36,
+  "broken_relative_links": [],
+  "pilot_audit_md_examples": {
+    "00a530387b7db3e8ad69": {
+      "category_matches": true,
+      "pos_query": "就该事项的方大集团而言，股份质押的接收方记为中国进出口银行辽宁省分行；就该事项的张桂丰而言，股份质押的接收方记为兴业证券股份有限公司。",
+      "neg_query": "就该事项的方大集团而言，股份质押的接收方记为兴业证券股份有限公司；就该事项的张桂丰而言，股份质押的接收方记为中国进出口银行辽宁省分行。"
+    },
+    "000b46244187145a19be": {
+      "category_matches": true,
+      "pos_query": "就该事项的房小红而言，持有公司股份记为2816万股。",
+      "neg_query": "就该事项的房小红而言，持有公司股份记为281.6万股。"
+    },
+    "000629805565c363d20b": {
+      "category_matches": true,
+      "pos_query": "金达威（2022年），长期借款占总资产的比例：4.01%；金达威（2022年），营业收入（按分行业）的营养和保健品占营业收入的比重：97.53%。",
+      "neg_query": "金达威（2022年），长期借款占总资产的比例：97.53%；金达威（2022年），营业收入（按分行业）的营养和保健品占营业收入的比重：4.01%。"
+    },
+    "0028dfa18199a00ec489": {
+      "category_matches": true,
+      "pos_query": "康德莱（2021年），委托出口的营业收入：269381401.61元；康德莱（2019年），委托出口的营业收入：106702364.49元。",
+      "neg_query": "康德莱（2021年），委托出口的营业收入：106702364.49元；康德莱（2019年），委托出口的营业收入：269381401.61元。"
+    },
+    "0018a7e6a758ac853283": {
+      "category_matches": true,
+      "pos_query": "天桥起重（2019年），投资活动现金流出小计：1629318148.4元；天桥起重（2022年），筹资活动产生的现金流量净额：-221201827.9元；天桥起重（2022年），投资活动现金流出小计：568649225.05元。",
+      "neg_query": "天桥起重（2019年），投资活动现金流出小计：1629318148.4元；天桥起重（2022年），筹资活动产生的现金流量净额：568649225.05元；天桥起重（2022年），投资活动现金流出小计：-221201827.9元。"
+    }
+  },
+  "new_url_checks": [
+    {
+      "label": "Row 7 BGE-M3",
+      "url": "https://aclanthology.org/2024.findings-acl.137/",
+      "http_code": 200,
+      "final_url": "https://aclanthology.org/2024.findings-acl.137/",
+      "content_type": "text/html; charset=utf-8",
+      "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation - ACL Anthology"
+    },
+    {
+      "label": "Row 22 Ralev arXiv",
+      "url": "https://arxiv.org/abs/2604.16351",
+      "http_code": 200,
+      "final_url": "https://arxiv.org/abs/2604.16351",
+      "content_type": "text/html; charset=utf-8",
+      "title": "[2604.16351] Training for Compositional Sensitivity Reduces Dense Retrieval Generalization"
+    },
+    {
+      "label": "Row 23 ColBERTv2",
+      "url": "https://aclanthology.org/2022.naacl-main.272/",
+      "http_code": 200,
+      "final_url": "https://aclanthology.org/2022.naacl-main.272/",
+      "content_type": "text/html; charset=utf-8",
+      "title": "ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction - ACL Anthology"
+    },
+    {
+      "label": "Row 24 PLAID DOI",
+      "url": "https://doi.org/10.1145/3511808.3557325",
+      "http_code": 403,
+      "final_url": "https://dl.acm.org/doi/10.1145/3511808.3557325",
+      "content_type": "text/html; charset=UTF-8",
+      "title": "Just a moment..."
+    },
+    {
+      "label": "Row 25 MVR",
+      "url": "https://aclanthology.org/2022.acl-long.414/",
+      "http_code": 200,
+      "final_url": "https://aclanthology.org/2022.acl-long.414/",
+      "content_type": "text/html; charset=utf-8",
+      "title": "Multi-View Document Representation Learning for Open-Domain Dense Retrieval - ACL Anthology"
+    },
+    {
+      "label": "Row 25 MVR PDF",
+      "url": "https://aclanthology.org/2022.acl-long.414.pdf",
+      "http_code": 200,
+      "final_url": "https://aclanthology.org/2022.acl-long.414.pdf",
+      "content_type": "application/pdf",
+      "title": "[PDF bytes=473968]"
+    }
+  ],
+  "notebook_check": {
+    "unexecuted": true,
+    "has_10_cu_limit": true,
+    "has_estimated_full_cost": true,
+    "has_fp16_bf16_note": true
+  }
+}

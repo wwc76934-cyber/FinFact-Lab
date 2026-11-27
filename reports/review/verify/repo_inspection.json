@@ -1,0 +1,204 @@
+{
+  "DocFEE_README": {
+    "status": 200,
+    "length": 4001,
+    "content": "# DocFEE\n\nThis project hosts the code for implementing the following paper:\n\n> [**DocFEE: A Dataset For Document-Level Chinese Financial Event Extraction**](https://TODO)          \n\n## Dataset\n\n![figs/fig_finee_case.png](figs/fig_finee_case.png)\n\n| **Key**          | **Value**   |\n|------------------|-------------|\n| Dataset Name     | DocFEE       |\n| Size             | 19,044      |\n| Event Type       | 9           |\n| Argument Type    | 38          |\n| Event Range      | 960.06      |\n| Event Count      | 1.86        |\n| Document Length  | 2277.25     |\n\n| Event Type                | Arguments                                                                                   |\n|---------------------------|---------------------------------------------------------------------------------------------|\n| Bankruptcy Liquidation    | Company Name, Industry, Announcement Date, Court of Acceptance, Judgment Date               |\n| Major Safety Incident     | Number of Casualties, Company Name, Announcement Date, Other Impacts, Loss Amount           |\n| Shareholder Reduction     | Reduction Start Date, Shareholder, Reduction Amount                                         |\n| Equity Pledge             | Receiver, Pledge Start Date, Pledgor, Pledge End Date, Pledge Amount                         |\n| Shareholder Increase      | Increase Start Date, Shareholder, Increase Amount                                           |\n| Equity Freeze             | Freeze Start Date, Freeze End Date, Freeze Amount, Frozen Shareholder                       |\n| Senior Executive Death    | Company Name, Death/Missing Date, Age at Death, Executive, Position                         |\n| Major Asset Loss          | Company Name, Announcement Date, Other Losses, Loss Amount                                  |\n| Major External Compensation | Company Name, Announcement Date, Compensation Recipient, Compensation Amount               |\n\nRun `unzip DocFEE_dataset.zip` to get the train and test set of DocFEE.\n\n## Usage\n\n### Setup\n\nPlease use `Python 3(.10)` as well as the following packages:\n```text\ntorch\ntransformers\nvllm\nnumpy\ntqdm\n```\n\n### HAC-Ann\n\n#### 1. Data Collection\n\nCrawl the latest announcements from [EastMoney](https://data.eastmoney.com/notices/).\n\nExample code:\n```\npython spider/spider.py\n```\n\n#### 2. Manual Annotation\n\nPlease refer to the open-source text annotation tool [doccano](https://github.com/doccano/doccano).\n\n#### 3. Rule-Based Filtering\n\nPre-label each document with event types based on rules using the following code:\n```\npython hac_ann/write_category_label.py\n```\nYou can discard documents with no automatic labels.\n\n#### 4. Model Filtering\n\nFirst, start a local inference API service with vllm:\n```\nCUDA_VISIBLE_DEVICES=7 python -m vllm.entrypoints.openai.api_server \\\n    --served-model-name Qwen1.5-32B-Chat \\\n    --model Qwen/Qwen1.5-32B-Chat \\\n    --max-model-len 16384 \\\n    --port 11032\n```\n\nLabel documents using the model:\n```\npython hac_ann/auto_label_qwen.py\n```\nYou can discard data with an empty list of labels.\n\n#### 5. Model Annotation\n\n* Adjust prompts:\nPrompts of different versions are saved in the `prompt/` folder and can be manually adjusted based on testing results.\n\n* Large-scale annotation: Set up the API key and input/output file paths:\n```\npython hac_ann/auto_label_openai.py\n```\nObtain the results after large-scale annotation.\n\n### Training\n\nUnder the `baseline/` folder, first prepare the datasets for different methods, including formatted training and test sets:\n```\npython baseline/baseline_data_prepare.py\n```\n\nAfter preparing the data paths and model saving paths, you can train and test different methods:\n* Event type classification:\n```\npython baseline/baseline_bert_classification.py\n```\n\n* MRC method:\nThe MRC method relies on the prediction results of the event classification model:\n```\npython baseline/bart_template.py\n```\n\n* NER method:\n```\npython baseline/bart_template.py\n```\n\n* SFT method:\n```\nbash finetune_gpt.sh\n```\n\n\n\n\n"
+  },
+  "DocFEE_data_dir": {
+    "status": 200,
+    "items": [
+      {
+        "name": ".DS_Store",
+        "type": "file",
+        "size": 6148
+      },
+      {
+        "name": "DFREE_dataset.zip",
+        "type": "file",
+        "size": 29343251
+      },
+      {
+        "name": "README.md",
+        "type": "file",
+        "size": 1826
+      }
+    ]
+  },
+  "DocFEE_spider_dir": {
+    "status": 200,
+    "items": [
+      {
+        "name": "spider.py",
+        "type": "file",
+        "size": 3505
+      }
+    ]
+  },
+  "DocFEE_hac_ann_dir": {
+    "status": 200,
+    "items": [
+      {
+        "name": "auto_label_openai.py",
+        "type": "file",
+        "size": 5504
+      },
+      {
+        "name": "auto_label_qwen.py",
+        "type": "file",
+        "size": 3874
+      },
+      {
+        "name": "get_table.py",
+        "type": "file",
+        "size": 2762
+      },
+      {
+        "name": "write_category_label.py",
+        "type": "file",
+        "size": 3785
+      }
+    ]
+  },
+  "FinMTEB_tasks_dir": {
+    "status": 200,
+    "items": [
+      {
+        "name": "Classification",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "Clustering",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "PairClassification",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "Reranking",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "Retrieval",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "STS",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "Summarization",
+        "type": "dir",
+        "size": 0
+      },
+      {
+        "name": "__init__.py",
+        "type": "file",
+        "size": 225
+      }
+    ]
+  },
+  "FinMTEB_retrieval_dir": {
+    "status": 200,
+    "items": [
+      {
+        "name": "AlphaFinRetrieval.py",
+        "type": "file",
+        "size": 707
+      },
+      {
+        "name": "DISCFinLLMComputingRetrieval.py",
+        "type": "file",
+        "size": 714
+      },
+      {
+        "name": "DISCFinLLMRetrieval.py",
+        "type": "file",
+        "size": 696
+      },
+      {
+        "name": "DuEEFinRetrieval.py",
+        "type": "file",
+        "size": 667
+      },
+      {
+        "name": "FinEvaEncyclopediaRetrieval.py",
+        "type": "file",
+        "size": 751
+      },
+      {
+        "name": "FinEvaRetrieval.py",
+        "type": "file",
+        "size": 698
+      },
+      {
+        "name": "FinTruthQARetrieval.py",
+        "type": "file",
+        "size": 682
+      },
+      {
+        "name": "SmoothNLPRetrieval.py",
+        "type": "file",
+        "size": 668
+      },
+      {
+        "name": "THUCNewsRetrieval.py",
+        "type": "file",
+        "size": 639
+      },
+      {
+        "name": "TheGoldmanZhRetrieval.py",
+        "type": "file",
+        "size": 645
+      },
+      {
+        "name": "__init__.py",
+        "type": "file",
+        "size": 1
+      }
+    ]
+  },
+  "FinMTEB_sts_dir": {
+    "status": 200,
+    "items": [
+      {
+        "name": "AFQMC.py",
+        "type": "file",
+        "size": 839
+      },
+      {
+        "name": "BQCorpus.py",
+        "type": "file",
+        "size": 898
+      },
+      {
+        "name": "__init__.py",
+        "type": "file",
+        "size": 0
+      }
+    ]
+  },
+  "Qwen3_blog_html": {
+    "status": 200,
+    "length": 27989,
+    "has_0.6B": true,
+    "has_reranker": true,
+    "has_last_token": false
+  },
+  "DocFEE_data_sample_.DS_Store": {
+    "status": 200,
+    "size": 6148,
+    "preview": "\u0000\u0000\u0000\u0001Bud1\u0000\u0000\u0010\u0000\u0000\u0000\b\u0000\u0000\u0000\u0010\u0000\u0000\u0000\u0000%\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+  },
+  "DocFEE_data_sample_README.md": {
+    "status": 200,
+    "size": 1826,
+    "preview": "# Dataset\n\n![../figs/fig_finee_case.png](../figs/fig_finee_case.png)\n\n| **Key**          | **Value**   |\n|------------------|-------------|\n| Dataset Name     | DocFEE       |\n| Size             | 19,044      |\n| Event Type       | 9           |\n| Argument Type    | 38          |\n| Event Range      | 960.06      |\n| Event Count      | 1.86        |\n| Document Length  | 2277.25     |\n\n| Event Type                | Arguments                                                                                   |\n|---------------------------|---------------------------------------------------------------------------------------------|\n| Bankruptcy Liquidation    | Company Name, Industry, Announcement Date, Court of Acceptance, Judgment Date               |\n| Major Safety Incident     | Number of Casualties, Company Name, Announcement Date, Other Impacts, Loss Amount           |\n| Shareholder Reduction     | Reduction Start Date, Shareholder, Reduction Amount                                         |\n| Equity Pledge             | Receiver, Pledge Start Date, Pledgor, Pledge End Date, Pledge Amount                         |\n| Shareholder Increase      | Increase Start Date, Shareholder, Increase Amount                                           |\n| Equity Freeze             | Freeze Start Date, Freeze End Date, Freeze Amount, Frozen Shareholder                       |\n| Senior Executive Death    | Company Name, Death/Missing Date, Age at Death, Executive, Position                         |\n| Major Asset Loss          | Company Name, Announcement Date, Other Losses, Loss Amount                                  |\n| Major External Compensation | Company Name, Announcement Date, Compensation Recipient, Compensation Amount               |\n\nRun `unzip DocFEE_dataset.zip` to get the train and test set of DocFEE.\n"
+  }
+}

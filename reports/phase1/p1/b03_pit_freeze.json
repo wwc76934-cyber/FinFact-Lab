@@ -1,0 +1,19 @@
+{
+  "frozen_date": "2026-11-27",
+  "version": "B03-PIT/1.0.0",
+  "source_path": "src/finfact_lab/p1_rules.py",
+  "source_sha256": "3ec232ba737d2036586659112a7b48764171a3a6831aa08d5b94f062c4a5e4bb",
+  "runner_path": "scripts/run_p1_rules.py",
+  "opencc_version": "1.1.9",
+  "opencc_config": "t2s.json",
+  "official_scoring_mode": "strict",
+  "ablation_mode": "restated",
+  "scoring_policy": "Formal P1 test gating recognizes B03-PIT-strict ONLY. B03-PIT-restated is strictly restricted to mechanism diagnostic ablation and does not count toward official baseline gating.",
+  "dev16_reference": {
+    "shard_path": "data/manifests/phase1_p1_shards/m2_dev16.jsonl",
+    "shard_sha256": "43a55b2eadcafd5eeba9bc90d9bb6f57cff5de70fb98497843003f5f3641e22b",
+    "strict_pit_4_stable": "6/16 (Layer_A 6/8, Layer_B 0/8)",
+    "restated_ablation_pit_4_stable": "12/16 (Layer_A 6/8, Layer_B 6/8; exposed literal-header vulnerability in Layer_B)",
+    "time_ambiguity_guard": "8/8 (100%)"
+  }
+}

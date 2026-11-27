@@ -1,0 +1,164 @@
+{
+  "started_utc": "2026-11-27T07:57:24.305650+00:00",
+  "scores_locked_utc": "2026-11-27T07:59:03.549967+00:00",
+  "status": "candidate_scores_locked_before_truth_join",
+  "groups": 40,
+  "rows": 1920,
+  "raw_scores_sha256_lf": "98f1d16b936f93b6b923c2a7049ce23823f5ddfe2a9c9637006f778c5906b5c4",
+  "annotation_report_sha256_lf": "5eaee7df9d0d3048c34fe9f4427088a8fbd5ab4df3277f1a42df245109c55162",
+  "inputs_sha256": "50013fdd61b29ad564d0fb50dc111aabab3ce8177904b4dbe9e5e3cb719c6e68",
+  "runner_sha256_lf": "11ad301b68b14bed1d76ac71323bb9a40c52f2af2f5e7e926158a896fb0d75c1",
+  "source_sha256_lf": {
+    "scripts/p0_bge_dev_timing.py": "1f4b1e38a0e151266269c760fddaff51cb856e63d30783e501c4aa2cd7e65bc2",
+    "scripts/p0_dev_inputs.py": "13909ea8d12e738f0a3882c41e5369e59b9bc90cbf88e446bde0ba9542f2e649",
+    "scripts/run_p0_neural_dev.py": "e7956f0dd87c2e2f6080a751ebd99987119f868b103e4c5cab8f7d64ee34976a",
+    "reports/phase1/p0/protocol.md": "329ca469d98080d85a3e1f93a8747b9e4f1231d6e276812254adb296d09cfb7d"
+  },
+  "m4_rule_sha256_lf": "98a6fcbc39556d41633f4e32b3123d2e5ff746f7375ef6fcecccaae42737138d",
+  "m5_config": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "checkpoint_files": {
+      "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "colbert_linear.pt": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+      "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "config.json": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad",
+      "special_tokens_map.json": "b1879d702821e753ffe4245048eee415d54a9385",
+      "tokenizer_config.json": "dc69ac559dcba2694012009aaa108c614541789a"
+    },
+    "device": "CPU",
+    "dtype": "float32",
+    "threads": 4,
+    "interop_threads": 1,
+    "batch_size": 1,
+    "limit_tokens_per_side": 256,
+    "truncation": false,
+    "torch": "2.6.0+cpu",
+    "transformers": "4.53.3",
+    "python": "3.12.0",
+    "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "eps": 1e-10
+  },
+  "runtime": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.0",
+    "checkpoint_verify_s": 2.4432920000108425,
+    "cold_load_s": 4.500332399999024,
+    "workload_s": 83.23735829998623,
+    "peak_resident_gib": 2.6050262451171875,
+    "peak_commit_gib": 3.9390907287597656,
+    "single_pair_end_to_end": {
+      "B03-raw": {
+        "n": 320,
+        "p50_ms": 0.4547499993350357,
+        "p95_ms": 0.7260999991558492,
+        "max_ms": 5.157600011443719
+      },
+      "B05": {
+        "n": 320,
+        "p50_ms": 297.2492500266526,
+        "p95_ms": 709.6351999789476,
+        "max_ms": 1094.0158999874257
+      },
+      "B06": {
+        "n": 320,
+        "p50_ms": 297.3557500226889,
+        "p95_ms": 710.0915999908466,
+        "max_ms": 1094.1423999902327
+      },
+      "zero_query_accounting_prior": {
+        "n": 320,
+        "p50_ms": 0.17995000234805048,
+        "p95_ms": 0.2851999888662249,
+        "max_ms": 0.5197999998927116
+      },
+      "year_only": {
+        "n": 320,
+        "p50_ms": 0.18884999735746533,
+        "p95_ms": 0.3032999811694026,
+        "max_ms": 0.662600010400638
+      },
+      "position_only": {
+        "n": 320,
+        "p50_ms": 0.19224999414291233,
+        "p95_ms": 0.29639998683705926,
+        "max_ms": 0.6078999722376466
+      }
+    },
+    "neural_fresh_query_and_candidate_pair": {
+      "B05": {
+        "n": 40,
+        "p50_ms": 680.5310499912594,
+        "p95_ms": 958.4645999711938,
+        "max_ms": 1094.0158999874257
+      },
+      "B06": {
+        "n": 40,
+        "p50_ms": 680.6578499963507,
+        "p95_ms": 961.7525999783538,
+        "max_ms": 1094.1423999902327
+      }
+    },
+    "group_seconds": [
+      2.2526717000000644,
+      1.9875929999980144,
+      1.8974914000136778,
+      1.852796799998032,
+      1.9714921000122558,
+      2.085542400018312,
+      2.2021933999785688,
+      1.8901378000155091,
+      1.7327442999812774,
+      1.7438720999925863,
+      1.7842783000087366,
+      1.8816992999927606,
+      2.0008986000029836,
+      1.933349899976747,
+      1.7776989999983925,
+      2.0261300000129268,
+      1.7390243999834638,
+      1.7300316999899223,
+      1.9372624999959953,
+      1.7674177000008058,
+      1.7826593999925535,
+      2.173006600001827,
+      2.058261300000595,
+      2.5091575999977067,
+      2.734730100026354,
+      2.1733631000097375,
+      2.1561707999790087,
+      2.6196001000062097,
+      2.3246232999954373,
+      2.066756999993231,
+      1.8503819000034127,
+      1.9489987999841105,
+      2.1452143999922555,
+      2.3267224000010174,
+      2.2205449000175577,
+      2.495665700000245,
+      2.1028527000162285,
+      2.0688870000012685,
+      2.3448226999898907,
+      2.939809299976332
+    ],
+    "group_end_to_end": {
+      "n": 40,
+      "p50_ms": 2042.1956500067608,
+      "p95_ms": 2619.6001000062097,
+      "max_ms": 2939.809299976332
+    },
+    "embedding_cache_hits": {
+      "query": 160,
+      "candidate": 240
+    },
+    "embedding_cache_misses": {
+      "query": 160,
+      "candidate": 80
+    },
+    "shared_forward_count": 240,
+    "max_successful_input_tokens": 70,
+    "c_minus_policy": "Reversed presentation reuses independent candidate scores.",
+    "pair_scope": "Rules operate directly on visible text. Each neural head includes shared cache lookup and any encoder forward, plus only its own score calculation. Shared latency overlaps across heads."
+  }
+}

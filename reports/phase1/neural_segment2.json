@@ -1,0 +1,49 @@
+{
+  "observed_utc": "2026-11-26T16:51:52.894496+00:00",
+  "first_segment_complete_bytes": 394264576,
+  "complete_ranges": 212,
+  "total_ranges": 271,
+  "bytes_in_complete_ranges": 1776217958,
+  "added_range_bytes": 1381953382,
+  "expected_backbone_bytes": 2271145830,
+  "bytes_still_needed": 494927872,
+  "expected_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+  "full_file_bytes": null,
+  "observed_full_sha256": null,
+  "full_sha256_verified": false,
+  "resume_command": ".\\.venv\\Scripts\\python scripts/fetch_bge.py --seconds 900",
+  "models": {
+    "B04": {
+      "status": "not_run",
+      "reason": "可下载，本轮优先完成 BGE 同底座对照，未运行",
+      "strict_win": null,
+      "strict_deltas_pp": null,
+      "median_inference_ms": null,
+      "throughput": null
+    },
+    "B05": {
+      "status": "not_run",
+      "reason": "全文件 SHA-256 尚未验证，未运行",
+      "strict_win": null,
+      "strict_deltas_pp": null,
+      "median_inference_ms": null,
+      "throughput": null
+    },
+    "B06": {
+      "status": "not_run",
+      "reason": "全文件 SHA-256 尚未验证，未运行",
+      "strict_win": null,
+      "strict_deltas_pp": null,
+      "median_inference_ms": null,
+      "throughput": null
+    },
+    "B07": {
+      "status": "not_run",
+      "reason": "可下载，本轮优先完成 BGE 同底座对照，未运行",
+      "strict_win": null,
+      "strict_deltas_pp": null,
+      "median_inference_ms": null,
+      "throughput": null
+    }
+  }
+}

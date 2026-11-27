@@ -1,0 +1,217 @@
+{
+  "sha": "ea50c0fb3aa07b1995b9c0b99c41b41c9401219d",
+  "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/ea50c0fb3aa07b1995b9c0b99c41b41c9401219d",
+  "tree": [
+    {
+      "path": ".DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "098ee3a4225b02ccc2aca1d4f01c0466c5dc5993",
+      "size": 10244,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/098ee3a4225b02ccc2aca1d4f01c0466c5dc5993"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "634d364feb26192913d6fe399a3b646a77ddd842",
+      "size": 4001,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/634d364feb26192913d6fe399a3b646a77ddd842"
+    },
+    {
+      "path": "baseline",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8b798b9e8ee5d20fe82748e02a07f11481d6b92",
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/e8b798b9e8ee5d20fe82748e02a07f11481d6b92"
+    },
+    {
+      "path": "baseline/baseline_bart_template.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fe6873ca85154d104d8e687f56c7b2054647743",
+      "size": 10413,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/9fe6873ca85154d104d8e687f56c7b2054647743"
+    },
+    {
+      "path": "baseline/baseline_bert_classification.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70e93ffcc09038f8dc2d441b487950c47a3e9bed",
+      "size": 7079,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/70e93ffcc09038f8dc2d441b487950c47a3e9bed"
+    },
+    {
+      "path": "baseline/baseline_bert_tagging.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f36489d70b0c5a32e522da7366a5b926f784328",
+      "size": 13531,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/6f36489d70b0c5a32e522da7366a5b926f784328"
+    },
+    {
+      "path": "baseline/baseline_data_prepare.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1806c0ed5fd0b79269fbae20d0fb20d3825a45c1",
+      "size": 15687,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/1806c0ed5fd0b79269fbae20d0fb20d3825a45c1"
+    },
+    {
+      "path": "baseline/baseline_gpt_sft.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48c4ea50b8ffb7b6bde1280e3df82d7097380d57",
+      "size": 18060,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/48c4ea50b8ffb7b6bde1280e3df82d7097380d57"
+    },
+    {
+      "path": "baseline/finetune_gpt.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3966e2799bb599113eb7a9154c826c773de70bbb",
+      "size": 2160,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/3966e2799bb599113eb7a9154c826c773de70bbb"
+    },
+    {
+      "path": "baseline/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f5ef95e5eda278b070b08ece5c4930cc5fbb1eb",
+      "size": 8233,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/6f5ef95e5eda278b070b08ece5c4930cc5fbb1eb"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "93e782cfcd84d194db85c87a5a7f5613e8ba7b3b",
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/93e782cfcd84d194db85c87a5a7f5613e8ba7b3b"
+    },
+    {
+      "path": "data/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "size": 6148,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/5008ddfcf53c02e82d7eee2e57c38e5672ef89f6"
+    },
+    {
+      "path": "data/DFREE_dataset.zip",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0befa3d5b5d80dc54241cc59ea59a9e0aa21f0b",
+      "size": 29343251,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/e0befa3d5b5d80dc54241cc59ea59a9e0aa21f0b"
+    },
+    {
+      "path": "data/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cc4ba8e8089ca70c8450cae1526a20ca63de479",
+      "size": 1826,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/2cc4ba8e8089ca70c8450cae1526a20ca63de479"
+    },
+    {
+      "path": "figs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "40de54da4fd68c78ece966585c458e063aa7abb8",
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/40de54da4fd68c78ece966585c458e063aa7abb8"
+    },
+    {
+      "path": "figs/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "size": 6148,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/5008ddfcf53c02e82d7eee2e57c38e5672ef89f6"
+    },
+    {
+      "path": "figs/fig_finee_case.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c006a443d130ae1e9b44a52fdaf897b2b6d61443",
+      "size": 930751,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/c006a443d130ae1e9b44a52fdaf897b2b6d61443"
+    },
+    {
+      "path": "hac_ann",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3fa9af8cf410cd2a27beeee160bc5b77ac77fb5",
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/c3fa9af8cf410cd2a27beeee160bc5b77ac77fb5"
+    },
+    {
+      "path": "hac_ann/auto_label_openai.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9db4a29cac7da6eae60149898080e72e75831f15",
+      "size": 5504,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/9db4a29cac7da6eae60149898080e72e75831f15"
+    },
+    {
+      "path": "hac_ann/auto_label_qwen.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bfcdcb178f4362def9fbeac6d26c8342171b4b6",
+      "size": 3874,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/8bfcdcb178f4362def9fbeac6d26c8342171b4b6"
+    },
+    {
+      "path": "hac_ann/get_table.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "154148e775bcff1632505175a6f171b908b89ca7",
+      "size": 2762,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/154148e775bcff1632505175a6f171b908b89ca7"
+    },
+    {
+      "path": "hac_ann/write_category_label.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9490094f87388f22bcec51459e8e5adb2c8b29e",
+      "size": 3785,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/b9490094f87388f22bcec51459e8e5adb2c8b29e"
+    },
+    {
+      "path": "prompt",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "12b74345e6b9bf3b6890eeab676945152ade848b",
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/12b74345e6b9bf3b6890eeab676945152ade848b"
+    },
+    {
+      "path": "prompt/prompt.template.v1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d08897f1b955c4cbbca9cc69ba27748aa7d2ca37",
+      "size": 7435,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/d08897f1b955c4cbbca9cc69ba27748aa7d2ca37"
+    },
+    {
+      "path": "prompt/prompt.template.v2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94e3d14d91da863727a591967c31d8a01c0ccd6e",
+      "size": 12954,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/94e3d14d91da863727a591967c31d8a01c0ccd6e"
+    },
+    {
+      "path": "spider",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8356c5470e1b3b12b644003e7b422dc4a90bdf5e",
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/trees/8356c5470e1b3b12b644003e7b422dc4a90bdf5e"
+    },
+    {
+      "path": "spider/spider.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cea1dafdcfe5f97432fb02fe382473853f23f00",
+      "size": 3505,
+      "url": "https://api.github.com/repos/tongzhou21/DocFEE/git/blobs/2cea1dafdcfe5f97432fb02fe382473853f23f00"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,50 @@
+# Local models, dependencies, and non-public data
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+/data/raw/
+/data/benchmarks/
+/data/manifests/**/*.jsonl
+
+# Private annotation data and binary evidence
+custodian_only/
+*_[Kk][Ee][Yy].*
+answer_key.*
+pack_seal.json
+*.[Pp][Dd][Ff]
+*.[Zz][Ii][Pp]
+*.[Pp][Nn][Gg]
+
+# Credentials
+.env*
+auth.json
+.netrc
+_netrc
+.git-credentials
+.pypirc
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Source and report files containing per-item answers or evidence
+/reports/phase1/p0/neural_dev_results.csv
+/reports/phase1/p0/rules_pairs.csv
+/reports/phase1/p0/test_pairs.csv
+/reports/phase1/p1/m3_qc.md
+/reports/phase1/p1/pit_pairs.csv
+/reports/phase1/p1/solvability_record.md
+/scripts/build_p1_dev16.py
+/scripts/build_p1_test_candidates.py
+/reports/phase1/p0/m3_annotation/**/annotation_form.csv
+/reports/phase1/p0/m3_annotation/**/layout_gate.md
+/reports/phase1/p0/m3_annotation/returns/
+reports/phase1/p1/human_gate/
+scripts/build_p1_human_gate.py
+docs/research_log.md
+reports/phase1/p1/m2_qc.md
+scripts/run_p1_rules.py

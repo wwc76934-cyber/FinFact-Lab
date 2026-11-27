@@ -1,0 +1,136 @@
+{
+  "status": "locked_returns_before_truth_read",
+  "protocol": "§9 双模型交叉标注 + 研究者可解性抽检",
+  "group_count": 40,
+  "annotators": {
+    "gpt": "GPT-6 (Codex)",
+    "gemini": "Google Gemini 4",
+    "legacy_draft": "AI-01"
+  },
+  "input_sha256": {
+    "form": "0e58b0bf195cdf7464c09c002dcd92608edbd45e0a8b2b2f580dcf239aad8f5f",
+    "gpt": "42d5f9b09734765f1dc6381e66e703bb6bd51f5df37f009f50c960010de1cc71",
+    "gemini": "ac44d4739a3d264342a3666ac02430343a522d0f6e50af94a2b786d6f245332b",
+    "legacy_draft": "7fe1da6627bfec91a13c7b681f480ca9b0a68c5fe9d3104e29880f46b7f839ae"
+  },
+  "input_names": {
+    "form": "annotation_form.csv",
+    "gpt": "gpt_annotations.csv",
+    "gemini": "gemini_annotations.csv",
+    "legacy_draft": "annotation_form_preannotated (1).csv"
+  },
+  "counts": {
+    "gpt": {
+      "labels": {
+        "B": 24,
+        "A": 16
+      },
+      "confidence": {
+        "3": 23,
+        "2": 17
+      },
+      "uncertain": 0,
+      "label_changes_vs_legacy_draft": 0
+    },
+    "gemini": {
+      "labels": {
+        "B": 24,
+        "A": 16
+      },
+      "confidence": {
+        "3": 23,
+        "2": 13,
+        "1": 4
+      },
+      "uncertain": 0,
+      "label_changes_vs_legacy_draft": 0
+    }
+  },
+  "gpt_vs_gemini": {
+    "matching": 40,
+    "denominator": 40,
+    "observed_agreement": 1.0,
+    "chance_agreement": 0.52,
+    "cohens_kappa": 1.0,
+    "matrix_first_by_second": {
+      "A": {
+        "A": 16,
+        "B": 0,
+        "uncertain": 0
+      },
+      "B": {
+        "A": 0,
+        "B": 24,
+        "uncertain": 0
+      },
+      "uncertain": {
+        "A": 0,
+        "B": 0,
+        "uncertain": 0
+      }
+    }
+  },
+  "gpt_vs_legacy_draft": {
+    "matching": 40,
+    "denominator": 40,
+    "observed_agreement": 1.0,
+    "chance_agreement": 0.52,
+    "cohens_kappa": 1.0,
+    "matrix_first_by_second": {
+      "A": {
+        "A": 16,
+        "B": 0,
+        "uncertain": 0
+      },
+      "B": {
+        "A": 0,
+        "B": 24,
+        "uncertain": 0
+      },
+      "uncertain": {
+        "A": 0,
+        "B": 0,
+        "uncertain": 0
+      }
+    }
+  },
+  "gemini_vs_legacy_draft": {
+    "matching": 40,
+    "denominator": 40,
+    "observed_agreement": 1.0,
+    "chance_agreement": 0.52,
+    "cohens_kappa": 1.0,
+    "matrix_first_by_second": {
+      "A": {
+        "A": 16,
+        "B": 0,
+        "uncertain": 0
+      },
+      "B": {
+        "A": 0,
+        "B": 24,
+        "uncertain": 0
+      },
+      "uncertain": {
+        "A": 0,
+        "B": 0,
+        "uncertain": 0
+      }
+    }
+  },
+  "owner_reported_provenance": "旧草稿由 GPT 家族生成。Gemini 未见草稿，发起者确认它对 40 页逐页渲染目视核验。",
+  "independence_review": {
+    "historical_section_8_numeric_trigger": true,
+    "historical_status": "独立性未获充分验证（疑似直接采纳草稿）",
+    "gpt_independent_evidence_beyond_legacy_draft": false,
+    "interpretation": "GPT 与旧草稿的标签完全一致时，同家族重复削弱增量佐证。两模型隔离作答后收敛，同时存在共同捷径的可能，需与真值及基线对照。历史阈值触发本身不能证明复制或草稿身份。"
+  },
+  "researcher_solvability": "本报告未收到或使用 15 组研究者回传。",
+  "adjudication": {
+    "rows": 0,
+    "judgment_fields": [
+      "label"
+    ],
+    "csv_sha256": "2b69c820671cc7e96847f8cfb664710a5bfc6c093554ffe2fe836155d4810fff"
+  }
+}

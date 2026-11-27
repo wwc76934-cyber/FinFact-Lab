@@ -1,0 +1,121 @@
+{
+  "task_repo_revision": "ca57d38af7e49c261a13e053f7f6afc105674b51",
+  "source_sha256": "7e5095c33df40464e79af6b3be9a96b1db6d0bbdcb2320a070046c5d6be8776f",
+  "reference_texts": 1665,
+  "datasets": {
+    "FinTruthQA": {
+      "revision": "73d569f6d438e430261a924f418ea99981196209",
+      "sha256": {
+        "corpus": "94d080028718ed7384135acf6f042078ed526509e01639ee5698fda036c653ae",
+        "queries": "5f8b8b029aa093a44c18ba1d89b72eceaa199d98f3776e5035858d5722dd87d9",
+        "data": "bb6909f9acb3553b29e661025c6a6eebbba0d056f335e40fdc5b2fd70c312641"
+      },
+      "card_license": null,
+      "queries": {
+        "rows": 5999,
+        "duplicate_ids": 0,
+        "duplicate_texts": 37,
+        "empty_texts": 0,
+        "overlap_exact": 0,
+        "overlap_7gram_jaccard75_only": 0
+      },
+      "corpus": {
+        "rows": 5999,
+        "duplicate_ids": 0,
+        "duplicate_texts": 102,
+        "empty_texts": 0,
+        "overlap_exact": 0,
+        "overlap_7gram_jaccard75_only": 0
+      },
+      "qrels": {
+        "rows": 5999,
+        "missing_query": 0,
+        "missing_corpus": 0,
+        "duplicate_edges": 0,
+        "unjudged_queries": 0,
+        "score_counts": {
+          "1": 5999
+        }
+      },
+      "upstream_answer_relevance": {
+        "counts": {
+          "1": 1161,
+          "2": 802,
+          "3": 4036
+        },
+        "source": "https://raw.githubusercontent.com/bethxx99/FinTruthQA/4fc4d7a5a6a355ba89a82cbe24c6e95f41bead4b/dataset/FinTruthQA.csv",
+        "source_sha256": "ebde860c012483780897ef0ab2cb2c9437e90a72d774207e460d183a59fef62f"
+      }
+    },
+    "FinEvaRetrieval": {
+      "revision": "ddd402799f8c6d8c8c7ec662a18641e276cfad31",
+      "sha256": {
+        "corpus": "3289115b64e76ad53b643b396193ee597fc6b07f6844854bea2c629e1ecb6916",
+        "queries": "78b3222fcfd879a63f8dafc10132a187a2d4e91313f0fc526f498bb8f7064a4f",
+        "data": "5523da37eee8263381ce6d135b384b94c7b3c289bd4b53750611d5cad4f0cf3d"
+      },
+      "card_license": null,
+      "queries": {
+        "rows": 175,
+        "duplicate_ids": 0,
+        "duplicate_texts": 0,
+        "empty_texts": 0,
+        "overlap_exact": 0,
+        "overlap_7gram_jaccard75_only": 0
+      },
+      "corpus": {
+        "rows": 175,
+        "duplicate_ids": 0,
+        "duplicate_texts": 0,
+        "empty_texts": 0,
+        "overlap_exact": 0,
+        "overlap_7gram_jaccard75_only": 0
+      },
+      "qrels": {
+        "rows": 175,
+        "missing_query": 0,
+        "missing_corpus": 0,
+        "duplicate_edges": 0,
+        "unjudged_queries": 0,
+        "score_counts": {
+          "1": 175
+        }
+      }
+    },
+    "AlphaFin": {
+      "revision": "f901493ea0dcb2faaad9624f586ece8238b06a52",
+      "sha256": {
+        "corpus": "83bf04b4bdd1ebad39d57d132e477c76541cdf2f95b9252774b297981f320e50",
+        "queries": "83ad6689a05df420ce9bf5bff618d119fdb4fff334ede177063ddbeac2865ef3",
+        "data": "89b1d1939d3740893b4b1dd213e2d52b7bb3afe7e28601f4aed8abd755468e41"
+      },
+      "card_license": null,
+      "queries": {
+        "rows": 10000,
+        "duplicate_ids": 0,
+        "duplicate_texts": 26,
+        "empty_texts": 0,
+        "overlap_exact": 0,
+        "overlap_7gram_jaccard75_only": 0
+      },
+      "corpus": {
+        "rows": 10000,
+        "duplicate_ids": 0,
+        "duplicate_texts": 2392,
+        "empty_texts": 0,
+        "overlap_exact": 0,
+        "overlap_7gram_jaccard75_only": 0
+      },
+      "qrels": {
+        "rows": 10000,
+        "missing_query": 0,
+        "missing_corpus": 0,
+        "duplicate_edges": 0,
+        "unjudged_queries": 0,
+        "score_counts": {
+          "1": 10000
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "status": "complete",
+  "scope": "P0_dev_only",
+  "started_utc": "2026-11-27T07:13:42.255822+00:00",
+  "memory_before_torch_import": {
+    "working_set_bytes": 21299200,
+    "peak_working_set_bytes": 21299200,
+    "private_bytes": 12001280,
+    "peak_commit_bytes": 12001280
+  },
+  "import_s": 28.242394100001547,
+  "checkpoint_verification_s": 1.731073600007221,
+  "configuration": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "checkpoint_files": {
+      "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "colbert_linear.pt": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+      "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "config.json": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad",
+      "special_tokens_map.json": "b1879d702821e753ffe4245048eee415d54a9385",
+      "tokenizer_config.json": "dc69ac559dcba2694012009aaa108c614541789a"
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "interop_threads": 1,
+    "batch_size": 1,
+    "max_tokens": 256,
+    "torch": "2.6.0+cpu",
+    "transformers": "4.53.3",
+    "python": "3.12.0",
+    "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "groups": 16,
+    "cache": "local weights only, no precomputed embeddings",
+    "heads": [
+      "B05",
+      "B06"
+    ]
+  },
+  "memory_before_cold_load": {
+    "working_set_bytes": 271482880,
+    "peak_working_set_bytes": 272371712,
+    "private_bytes": 621862912,
+    "peak_commit_bytes": 622039040
+  },
+  "cold_load_s": 6.015419300005306,
+  "memory_after_cold_load": {
+    "working_set_bytes": 1573842944,
+    "peak_working_set_bytes": 1573842944,
+    "private_bytes": 4217548800,
+    "peak_commit_bytes": 4217556992
+  },
+  "groups_completed": 16,
+  "group_seconds": [
+    2.6183603999961633,
+    1.8959135999903083,
+    1.912467199988896,
+    2.4113589999906253,
+    2.13284289999865,
+    1.6677568000159226,
+    1.8497606000164524,
+    2.0914943999960087,
+    2.0142859000188764,
+    1.880825600004755,
+    1.8515090000000782,
+    2.0488275999960024,
+    1.8886848999827635,
+    2.11285379997571,
+    2.054781000013463,
+    2.4210273000062443
+  ],
+  "memory_latest": {
+    "working_set_bytes": 1796345856,
+    "peak_working_set_bytes": 2791849984,
+    "private_bytes": 3236007936,
+    "peak_commit_bytes": 4224045056
+  },
+  "workload_s": 32.879799899994396,
+  "shared_forward_count": 96,
+  "max_input_tokens": 67,
+  "input_truncations": 0,
+  "encoding": {
+    "n": 96,
+    "p50_ms": 332.79934999882244,
+    "p95_ms": 452.4344000092242,
+    "max_ms": 709.1647000052035
+  },
+  "group_end_to_end": {
+    "n": 16,
+    "p50_ms": 2031.5567500074394,
+    "p95_ms": 2618.3603999961633,
+    "max_ms": 2618.3603999961633
+  },
+  "b05_dense_fixed_vectors": {
+    "n": 128,
+    "p50_ms": 0.017350015696138144,
+    "p95_ms": 0.03270001616328955,
+    "max_ms": 0.06420002318918705
+  },
+  "b06_maxsim_fixed_vectors": {
+    "n": 128,
+    "p50_ms": 0.1287500053877011,
+    "p95_ms": 0.27150000096298754,
+    "max_ms": 4.103200015379116
+  },
+  "final_memory": {
+    "working_set_bytes": 1796349952,
+    "peak_working_set_bytes": 2791849984,
+    "private_bytes": 3236007936,
+    "peak_commit_bytes": 4224045056
+  },
+  "peak_working_set_gib": 2.6001129150390625,
+  "peak_commit_gib": 3.933948516845703,
+  "m6_gpu_latency_trigger": false,
+  "m6_threshold_seconds_per_group": 300,
+  "memory_definition": "Win32 process-lifetime PeakWorkingSetSize (resident RAM) and PeakPagefileUsage (commit).",
+  "cold_load_definition": "New Python process, no loaded model; OS disk cache may be warm after SHA verification."
+}

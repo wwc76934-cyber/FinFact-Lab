@@ -1,0 +1,280 @@
+{
+  "verified_at": "2026-11-26T20:54:30.820935",
+  "urls": {
+    "1_FinMTEB": {
+      "url": "https://aclanthology.org/2025.emnlp-main.179/",
+      "status": 200,
+      "final_url": "https://aclanthology.org/2025.emnlp-main.179/",
+      "title": "FinMTEB: Finance Massive Text Embedding Benchmark - ACL Anthology",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": "Abstract The efficacy of text embedding models in representing and retrieving information is crucial for many NLP applications, with performance significantly advanced by Large Language Models (LLMs). Despite this progress, existing benchmarks predominantly use general-purpose datasets, inadequately addressing the nuanced requirements of specialized domains like finance. To bridge this gap, we introduce the Finance Massive Text Embedding Benchmark (FinMTEB), a comprehensive evaluation suite specifically designed for the financial domain. FinMTEB encompasses 64 datasets across 7 task types, inc"
+    },
+    "2_NumeracyGap": {
+      "url": "https://aclanthology.org/2026.findings-eacl.289/",
+      "status": 200,
+      "final_url": "https://aclanthology.org/2026.findings-eacl.289/",
+      "title": "Revealing the Numeracy Gap: An Empirical Investigation of Text Embedding Models - ACL Anthology",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": "Abstract Text embedding models are widely used in natural language processing applications. However, their capability is often benchmarked on tasks that do not require understanding nuanced numerical information in text. As a result, it remains unclear whether current embedding models can precisely encode numerical content, such as numbers, into embeddings. This question is critical because embedding models are increasingly applied in domains where numbers matter, such as finance and healthcare. For example, ”Company X’s market share grew by 2%” should be interpreted very differently from ”Com"
+    },
+    "3_NASH": {
+      "url": "https://aclanthology.org/2026.findings-acl.1119/",
+      "status": 200,
+      "final_url": "https://aclanthology.org/2026.findings-acl.1119/",
+      "title": "NASH: Numerically Aware Scoring Heuristic for Robust Semantic Similarity - ACL Anthology",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": "Abstract Numerical precision is critical in financial NLP, yet embedding-based semantic similarity metrics exhibit numerical blindness—failing to distinguish contradictory values within similar contexts. We introduce NASH (Numerically Aware Scoring Hueristic), a model-agnostic metric that decouples numerical verification from textual semantic evaluation through a three-stage pipeline: (1) modal separation via numeric masking, (2) dual-channel similarity estimation through masked-text similarity and context-aware numeric alignment, and (3) IDF-weighted aggregation. NASH functions as a drop-in e"
+    },
+    "4_FinFEVER": {
+      "url": "https://aclanthology.org/2026.finnlp-1.42/",
+      "status": 200,
+      "final_url": "https://aclanthology.org/2026.finnlp-1.42/",
+      "title": "When FEVER Meets Finance: A Controlled Benchmark Reveals Overlap-Driven Financial Claim Verification - ACL Anthology",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": "Abstract Realistic financial misinformation is typically a single-token edit of a true statement, yet no public financial dataset supports per-edit statements about which factual changes a verification system can detect. We introduce a controlled benchmark of 1,489 claim-evidence pairs derived from SEC 10-K filings via documented FactCC-style perturbations (number changes, negation flips, entity swaps, evidence mismatches), each pair tagged with its generation rule, and use it to evaluate eleven models spanning three technological generations - TF-IDF linear classifiers, tree ensembles, and ne"
+    },
+    "5_CFQA": {
+      "url": "https://aclanthology.org/2026.fnp-1.3/",
+      "status": 200,
+      "final_url": "https://aclanthology.org/2026.fnp-1.3/",
+      "title": "CFQA: A Chinese Financial Question Answering Benchmark from Corporate Annual Reports - ACL Anthology",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": "Abstract We present CFQA, a Chinese financial question answering benchmark constructed from 50 publicly listed companies’ annual reports spanning 2023–2025. The benchmark comprises 500 questions, derived by applying 10 question templates to each source document, and covers five categories: fact extraction, enumeration, comparative calculation, judgment verification, and reasoning analysis. All gold-standard answers are manually annotated and grounded in the source reports. To illustrate benchmark utility, we evaluate a retrieval-augmented generation (RAG) system against a no-retrieval baseline"
+    },
+    "6_ColBERT": {
+      "url": "https://arxiv.org/abs/2004.12832",
+      "status": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    "7_BGE_M3": {
+      "url": "https://arxiv.org/abs/2402.03216",
+      "status": null,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    "8_Qwen3_Emb": {
+      "url": "https://qwenlm.github.io/blog/qwen3-embedding/",
+      "status": 200,
+      "final_url": "https://qwenlm.github.io/blog/qwen3-embedding/",
+      "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models | Qwen",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": ""
+    },
+    "9_Probing": {
+      "url": "https://aclanthology.org/D19-1275/",
+      "status": 200,
+      "final_url": "https://aclanthology.org/D19-1275/",
+      "title": "Designing and Interpreting Probes with Control Tasks - ACL Anthology",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": "Abstract Probes, supervised models trained to predict properties (like parts-of-speech) from representations (like ELMo), have achieved high accuracy on a range of linguistic tasks. But does this mean that the representations encode linguistic structure or just that the probe has learned the linguistic task? In this paper, we propose control tasks, which associate word types with random outputs, to complement linguistic tasks. By construction, these tasks can only be learned by the probe itself. So a good probe, (one that reflects the representation), should be selective, achieving high lingui"
+    },
+    "10_DocFEE_Nature": {
+      "url": "https://www.nature.com/articles/s41597-025-05083-9",
+      "status": 200,
+      "final_url": "https://www.nature.com/articles/s41597-025-05083-9",
+      "title": "Client Challenge",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": ""
+    },
+    "Repo_DocFEE": {
+      "url": "https://github.com/tongzhou21/DocFEE",
+      "status": 200,
+      "final_url": "https://github.com/tongzhou21/DocFEE",
+      "title": "GitHub - tongzhou21/DocFEE · GitHub",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": ""
+    },
+    "Repo_FinMTEB": {
+      "url": "https://github.com/yixuantt/FinMTEB",
+      "status": 200,
+      "final_url": "https://github.com/yixuantt/FinMTEB",
+      "title": "GitHub - yixuantt/FinMTEB: FinMTEB: Finance Massive Text Embedding Benchmark (EMNLP 2025 Main) · GitHub",
+      "refresh": "",
+      "citation_title": [],
+      "citation_authors": [],
+      "citation_date": [],
+      "citation_venue": [],
+      "abstract_snippet": ""
+    }
+  },
+  "github": {
+    "API_DocFEE_repo": {
+      "status": 200,
+      "full_name": "tongzhou21/DocFEE",
+      "description": null,
+      "license": null,
+      "default_branch": "main",
+      "stargazers_count": 8,
+      "pushed_at": "2025-01-02T14:20:20Z",
+      "archived": false
+    },
+    "API_DocFEE_contents": {
+      "status": 200,
+      "items": [
+        {
+          "name": ".DS_Store",
+          "type": "file",
+          "size": 10244
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "size": 4001
+        },
+        {
+          "name": "baseline",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "data",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "figs",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "hac_ann",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "prompt",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "spider",
+          "type": "dir",
+          "size": 0
+        }
+      ]
+    },
+    "API_FinMTEB_repo": {
+      "status": 200,
+      "full_name": "yixuantt/FinMTEB",
+      "description": "FinMTEB: Finance Massive Text Embedding Benchmark (EMNLP 2025 Main)",
+      "license": null,
+      "default_branch": "main",
+      "stargazers_count": 55,
+      "pushed_at": "2025-11-15T04:59:04Z",
+      "archived": false
+    },
+    "API_FinMTEB_contents": {
+      "status": 200,
+      "items": [
+        {
+          "name": ".gitignore",
+          "type": "file",
+          "size": 1992
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "size": 2478
+        },
+        {
+          "name": "eval_FinanceMTEB.py",
+          "type": "file",
+          "size": 3283
+        },
+        {
+          "name": "eval_instruction.py",
+          "type": "file",
+          "size": 6089
+        },
+        {
+          "name": "example_models",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "finance_mteb",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "requirements.txt",
+          "type": "file",
+          "size": 229
+        },
+        {
+          "name": "source",
+          "type": "dir",
+          "size": 0
+        },
+        {
+          "name": "task_list.py",
+          "type": "file",
+          "size": 2110
+        }
+      ]
+    },
+    "RAW_DocFEE_README.md": {
+      "status": 200,
+      "length": 4001,
+      "preview": "# DocFEE\n\nThis project hosts the code for implementing the following paper:\n\n> [**DocFEE: A Dataset For Document-Level Chinese Financial Event Extraction**](https://TODO)          \n\n## Dataset\n\n![figs/fig_finee_case.png](figs/fig_finee_case.png)\n\n| **Key**          | **Value**   |\n|------------------|-------------|\n| Dataset Name     | DocFEE       |\n| Size             | 19,044      |\n| Event Type       | 9           |\n| Argument Type    | 38          |\n| Event Range      | 960.06      |\n| Event Count      | 1.86        |\n| Document Length  | 2277.25     |\n\n| Event Type                | Arguments                                                                                   |\n|---------------------------|---------------------------------------------------------------------------------------------|\n| Bankruptcy Liquidation    | Company Name, Industry, Announcement Date, Court of Acceptance, Judgment Date               |\n| Major Safety Incident     | Number of Casualties, Company Name, Announcement Date, Other Impacts, Loss Amount           |\n| Shareholder Reduction     | Reduction Start Date, Shareholder, Reduction Amount                                         |\n| Equity Pledge             | Receiver, Pledge Start Date, Pledgor, Pledge End Date, Pledge Amount                         |\n| Shareholder Increase      | Increase Start Date, Shareholder, Increase Amount                                           |\n| Equity Freeze             | Freeze Start Date, Freeze End Date, F"
+    },
+    "RAW_DocFEE_LICENSE": {
+      "status": 404
+    },
+    "RAW_DocFEE_LICENSE.md": {
+      "status": 404
+    },
+    "RAW_DocFEE_schema.json": {
+      "status": 404
+    },
+    "RAW_FinMTEB_README.md": {
+      "status": 200,
+      "length": 2466,
+      "preview": "<div align=\"center\">\n    <img src=\"source/main.png\" alt=\"Logo\" width=\"60%\" />\n</div>\n\n# FinMTEB: Finance Massive Text Embedding Benchmark\nFinance Massive Text Embedding Benchmark (FinMTEB), an embedding benchmark consists of **64 financial domain-specific text datasets**, across **English and Chinese**, spanning **seven different tasks**. All datasets in FinMTEB are finance-domain specific, either previously used in financial NLP research or newly developed by the authors.\n\n* Paper Link:\n  \n  📚 [FinMTEB: Finance Massive Text Embedding Benchmark](https://arxiv.org/abs/2502.10990) 🎉 accepted by EMNLP 2025. \n  \n  📚 [Do We Need Domain-Specific Embedding Models? An Empirical Investigation](https://arxiv.org/pdf/2409.18511v1)\n* 🤗 [Leaderboard](https://huggingface.co/spaces/FinanceMTEB/FinanceMTEB_Leaderboard)\n\n---\n## Usage \n* The basic pipeline is built upon [MTEB](https://github.com/embeddings-benchmark/mteb). \n\n### Install\n\n```\nconda create -n finmteb python=3.10\ngit clone https://github.com/yixuantt/FinMTEB.git\ncd FinMTEB\npip install -r requirements.txt\n```\n\n### Task selection\nFinMTEB offers 7 tasks and 64 datasets, which you can choose according to your needs.\n\n```\nimport finance_mteb \n\ntasks = finance_mteb.get_tasks(task_types=[\"Clustering\", \"Retrieval\",\"PairClassification\",\"Reranking\",\"STS\",\"Summarization\",\"Classification\"]) # All 7 Tasks\n```\n\n### Running a Benchmark\n\n```\nfrom finance_mteb import MTEB\ntask = \"FinSTS\"\nevaluation = MTEB(tasks=[task])\nevaluation.run(model, outpu"
+    },
+    "RAW_FinMTEB_LICENSE": {
+      "status": 404
+    },
+    "RAW_FinMTEB_LICENSE.md": {
+      "status": 404
+    },
+    "RAW_FinMTEB_schema.json": {
+      "status": 404
+    }
+  }
+}

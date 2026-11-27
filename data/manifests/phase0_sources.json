@@ -1,0 +1,110 @@
+[
+  {
+    "path": "DocFEE-ea50c0f.zip",
+    "url": "https://raw.githubusercontent.com/tongzhou21/DocFEE/ea50c0fb3aa07b1995b9c0b99c41b41c9401219d/data/DFREE_dataset.zip",
+    "bytes": 29343251,
+    "sha256": "c1e9db7490216a24454a4def9c8981223a2093540378dd5421e5f9552f72abf1"
+  },
+  {
+    "path": "cfqa-company-test.json",
+    "url": "https://raw.githubusercontent.com/ygan/CFQA/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_test.json",
+    "bytes": 995666,
+    "sha256": "e4c08332a1f6aada430ac94fe62106fd557c3d80cd68c495118412bb7704bc7d"
+  },
+  {
+    "path": "cfqa-company-train.json",
+    "url": "https://raw.githubusercontent.com/ygan/CFQA/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_train.json",
+    "bytes": 3224914,
+    "sha256": "67c13264ed20601f4ace8004d575fb7e0b504a883d17fdb373c90deaa8c461da"
+  },
+  {
+    "path": "cfqa-zhu-500.json",
+    "url": "https://raw.githubusercontent.com/zhutianning/Hallucination-detection-for-RAG/6ddec290d48edb01086c30f15a5e0326690ccb3f/datas/test_advanced_500.json",
+    "bytes": 172059,
+    "sha256": "85a79c53431fb54d59522149a7e1a789510cc954f90964db38a4bded78bc487a"
+  },
+  {
+    "path": "fenghuo-2019-summary.pdf",
+    "url": "https://static.cninfo.com.cn/finalpage/2020-04-11/1207482530.PDF",
+    "bytes": 322351,
+    "sha256": "85492d8b7d1863169ecaf6b4909d6f1917acde6d27e43826d788171ac17aaf3c"
+  },
+  {
+    "path": "fenghuo-2020-full.pdf",
+    "url": "https://static.cninfo.com.cn/finalpage/2021-04-09/1209656999.PDF",
+    "bytes": 745116,
+    "sha256": "6f5f317651b3125c1c4062a83bb8fb079cf4bb243e8b1469274cc6fa2884bed8"
+  },
+  {
+    "path": "fenghuo-2021-summary.pdf",
+    "url": "https://static.cninfo.com.cn/finalpage/2022-04-16/1212943596.PDF",
+    "bytes": 213967,
+    "sha256": "64cbd5cbb7f0059f25b6c8539f528e605517a92bafa751e939913eec6d7989b0"
+  },
+  {
+    "path": "fenghuo-2022-full.pdf",
+    "url": "https://static.cninfo.com.cn/finalpage/2023-04-12/1216382408.PDF",
+    "bytes": 1953760,
+    "sha256": "be9bef33ee8d5df5cd74c14bd01c089a5a583cd2b2a436ce1edf2754623cfdec"
+  },
+  {
+    "path": "finmteb-disc/corpus-0.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=FinanceMTEB%2FDISCFinLLM-Retrieval&split=train&config=corpus&offset=0&length=100",
+    "bytes": 142224,
+    "sha256": "9a48425220327fa4565ef3a50ccd5fc3bbec8d771f9c81cfe91090b443020979"
+  },
+  {
+    "path": "finmteb-disc/corpus-100.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=FinanceMTEB%2FDISCFinLLM-Retrieval&split=train&config=corpus&offset=100&length=68",
+    "bytes": 86966,
+    "sha256": "42ed16a8d963f1f0d91f2680bc1129a17b662dfa295a65dcdf27d9faa44e55bf"
+  },
+  {
+    "path": "finmteb-disc/corpus.parquet",
+    "url": "https://huggingface.co/datasets/FinanceMTEB/DISCFinLLM-Retrieval/resolve/00fb9b68b7e204b1fd03a3433ad81cbc6282aa0c/corpus/train-00000-of-00001.parquet?download=true",
+    "bytes": 141491,
+    "sha256": "dbd00b91dce297592e1e8c75fff22011b6abbce1fcda35374ea9dd11d8297b49"
+  },
+  {
+    "path": "finmteb-disc/data.parquet",
+    "url": "https://huggingface.co/datasets/FinanceMTEB/DISCFinLLM-Retrieval/resolve/00fb9b68b7e204b1fd03a3433ad81cbc6282aa0c/data/train-00000-of-00001.parquet?download=true",
+    "bytes": 3583,
+    "sha256": "50277d962edccef445980bff977765d3e06e530f86f1bc3572089bd45ce70b3d"
+  },
+  {
+    "path": "finmteb-disc/default-0.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=FinanceMTEB%2FDISCFinLLM-Retrieval&split=train&config=default&offset=0&length=100",
+    "bytes": 8665,
+    "sha256": "cc1d2cb6846ede3c41096b0a77fc5868ba72778bd88b8cb5594b1501fc98004f"
+  },
+  {
+    "path": "finmteb-disc/default-100.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=FinanceMTEB%2FDISCFinLLM-Retrieval&split=train&config=default&offset=100&length=68",
+    "bytes": 6132,
+    "sha256": "d2c09c83751613f89684391ed39f5417b8ad60fcdd8e99b9b6c8d9d3dba8a32a"
+  },
+  {
+    "path": "finmteb-disc/queries-0.json",
+    "url": "https://datasets-server.huggingface.co/rows?dataset=FinanceMTEB%2FDISCFinLLM-Retrieval&split=train&config=queries&offset=0&length=61",
+    "bytes": 9843,
+    "sha256": "901df5545e19c180a48192ac57d10c7a745500f49e1c236da31ed859580cd5e2"
+  },
+  {
+    "path": "finmteb-disc/queries.parquet",
+    "url": "https://huggingface.co/datasets/FinanceMTEB/DISCFinLLM-Retrieval/resolve/00fb9b68b7e204b1fd03a3433ad81cbc6282aa0c/queries/train-00000-of-00001.parquet?download=true",
+    "bytes": 6445,
+    "sha256": "9fdb1ad8fafc48d378b152b19827d856be35ad02a7b6ff9e3bc400a0eca1e0a2"
+  },
+  {
+    "path": "haozhi-2021-046.pdf",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202105141491688439_1.pdf",
+    "bytes": 84515,
+    "sha256": "8784d25e98199f981a2d3d464e54c8473e719955a70fa7a5bf798ec329f96e1a"
+  },
+  {
+    "path": "qwen-tokenizer.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/tokenizer.json",
+    "bytes": 11423705,
+    "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+  }
+]

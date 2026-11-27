@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-26T16:47:24.227872+00:00",
+  "archive_sha256": "7e73bd8eedd4d37db9852a642da293b0bc120e205e7499c1a0d636bfaa1ca696",
+  "zip_rebuild_byte_identical": true,
+  "archive_bytes": 39161,
+  "locked_linux_dependencies": 39,
+  "input_validation": "Verified 64 groups; no inference performed",
+  "test_stdout": "..................................                                       [100%]\n34 passed in 16.50s",
+  "cpu_token_preflight": {
+    "texts_per_encoder": 192,
+    "BGE_max_tokens": 73,
+    "B04_max_tokens": 119,
+    "BGE_tokens": 7979,
+    "B04_tokens": 11060,
+    "B04_actual_final_token": 151643,
+    "B04_configured_eos": "<|im_end|>",
+    "B07_tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "B07_pairs": 128,
+    "B07_max_joint_tokens": 269,
+    "B07_total_joint_tokens": 22338,
+    "B07_label_ids": {
+      "no": [
+        2152
+      ],
+      "yes": [
+        9693
+      ]
+    }
+  },
+  "gpu_runs_by_executor": 0,
+  "colab_charges_by_executor": 0,
+  "phase1_full_neural_results_received": false
+}

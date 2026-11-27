@@ -1,0 +1,286 @@
+{
+  "counts": {
+    "upstream_rows": 2100,
+    "after_exclusions": 1762,
+    "eligible_single_quantity": 96,
+    "eligible_companies": 5
+  },
+  "companies": 5,
+  "source_sha256": "e4c08332a1f6aada430ac94fe62106fd557c3d80cd68c495118412bb7704bc7d",
+  "dataset_sha256": "79672bce94866b63158c3c7ddfba9c9f4ef484629423d6f41b947ece5ea7951b",
+  "implementation_sha256": "de4c628b08e4a085945ed8fcfe2ae6a927b0b3708cf11d59e5fdf8d285683409",
+  "scoring_sha256": "faf436cf69759eb1c2299605a7030b4ad4cfeb5809a487765a39902c7ca61a14",
+  "sources": [
+    {
+      "group_id": "002727/9424/9432",
+      "year": "2022",
+      "unit": "元",
+      "pages": [
+        [
+          [
+            196
+          ]
+        ],
+        [
+          [
+            196
+          ]
+        ]
+      ],
+      "value_offsets": [
+        [
+          24,
+          34
+        ],
+        [
+          23,
+          34
+        ]
+      ]
+    },
+    {
+      "group_id": "300188/9311/9319",
+      "year": "2021",
+      "unit": "元",
+      "pages": [
+        [
+          [
+            36
+          ]
+        ],
+        [
+          [
+            87
+          ]
+        ]
+      ],
+      "value_offsets": [
+        [
+          23,
+          36
+        ],
+        [
+          19,
+          32
+        ]
+      ]
+    },
+    {
+      "group_id": "600249/5891/5927",
+      "year": "2021",
+      "unit": "元",
+      "pages": [
+        [
+          [
+            67
+          ]
+        ],
+        [
+          [
+            67
+          ]
+        ]
+      ],
+      "value_offsets": [
+        [
+          26,
+          37
+        ],
+        [
+          26,
+          37
+        ]
+      ]
+    },
+    {
+      "group_id": "603289/2404/2408",
+      "year": "2021",
+      "unit": "元",
+      "pages": [
+        [
+          [
+            156
+          ]
+        ],
+        [
+          [
+            156
+          ]
+        ]
+      ],
+      "value_offsets": [
+        [
+          22,
+          32
+        ],
+        [
+          22,
+          33
+        ]
+      ]
+    },
+    {
+      "group_id": "688228/9584/9596",
+      "year": "2022",
+      "unit": "元",
+      "pages": [
+        [
+          [
+            130
+          ]
+        ],
+        [
+          [
+            252
+          ]
+        ]
+      ],
+      "value_offsets": [
+        [
+          15,
+          28
+        ],
+        [
+          22,
+          35
+        ]
+      ]
+    }
+  ],
+  "b03_two_extracted_clauses": 1,
+  "b03_exact_bindings": 0,
+  "results": [
+    {
+      "task": "binding",
+      "model": "B00",
+      "n": 5,
+      "win": 0,
+      "tie": 4,
+      "loss": 1,
+      "accuracy_half_tie": 0.4,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": -0.0003245803024378713
+    },
+    {
+      "task": "binding",
+      "model": "B01",
+      "n": 5,
+      "win": 0,
+      "tie": 5,
+      "loss": 0,
+      "accuracy_half_tie": 0.5,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": 0.0
+    },
+    {
+      "task": "binding",
+      "model": "B02",
+      "n": 5,
+      "win": 0,
+      "tie": 5,
+      "loss": 0,
+      "accuracy_half_tie": 0.5,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": 0.0
+    },
+    {
+      "task": "binding",
+      "model": "B03",
+      "n": 5,
+      "win": 0,
+      "tie": 5,
+      "loss": 0,
+      "accuracy_half_tie": 0.5,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": 0.0
+    },
+    {
+      "task": "binding",
+      "model": "B08",
+      "n": 5,
+      "win": 0,
+      "tie": 5,
+      "loss": 0,
+      "accuracy_half_tie": 0.5,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": 0.0
+    },
+    {
+      "task": "binding",
+      "model": "year_only",
+      "n": 5,
+      "win": 0,
+      "tie": 5,
+      "loss": 0,
+      "accuracy_half_tie": 0.5,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": 0.0
+    },
+    {
+      "task": "two_candidate_QA",
+      "model": "B00",
+      "n": 10,
+      "win": 10,
+      "tie": 0,
+      "loss": 0,
+      "accuracy_half_tie": 1.0,
+      "strict_win": 1.0,
+      "hard_negative_beat_rate": 1.0,
+      "mean_margin": 0.28791623211954753
+    },
+    {
+      "task": "two_candidate_QA",
+      "model": "B01",
+      "n": 10,
+      "win": 10,
+      "tie": 0,
+      "loss": 0,
+      "accuracy_half_tie": 1.0,
+      "strict_win": 1.0,
+      "hard_negative_beat_rate": 1.0,
+      "mean_margin": 27.28536331036517
+    },
+    {
+      "task": "two_candidate_QA",
+      "model": "B02",
+      "n": 10,
+      "win": 6,
+      "tie": 4,
+      "loss": 0,
+      "accuracy_half_tie": 0.8,
+      "strict_win": 0.6,
+      "hard_negative_beat_rate": 0.6,
+      "mean_margin": 0.11666666666666667
+    },
+    {
+      "task": "two_candidate_QA",
+      "model": "B08",
+      "n": 10,
+      "win": 10,
+      "tie": 0,
+      "loss": 0,
+      "accuracy_half_tie": 1.0,
+      "strict_win": 1.0,
+      "hard_negative_beat_rate": 1.0,
+      "mean_margin": 0.16358995192540282
+    },
+    {
+      "task": "two_candidate_QA",
+      "model": "year_only",
+      "n": 10,
+      "win": 0,
+      "tie": 10,
+      "loss": 0,
+      "accuracy_half_tie": 0.5,
+      "strict_win": 0.0,
+      "hard_negative_beat_rate": 0.0,
+      "mean_margin": 0.0
+    }
+  ]
+}

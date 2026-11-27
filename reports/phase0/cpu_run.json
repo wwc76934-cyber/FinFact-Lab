@@ -1,0 +1,91 @@
+{
+  "experiment": "P0-E00-cpu-closeout",
+  "commit": "75473fa5bab52ec8b6db11fb0133fc43031f6d7b",
+  "commit_role": "First commit archiving the measured source and output bytes after this run; HEAD was unborn at execution time.",
+  "started": "2026-11-26T21:55:13.768119+08:00",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "interpreter": "D:\\LLM\\finfact-lab\\.venv\\Scripts\\python.exe",
+  "base": "C:\\Users\\18137\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "pythonpath": "src",
+  "commands": [
+    {
+      "module": "finfact_lab.audit",
+      "argv": [
+        "D:\\LLM\\finfact-lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "finfact_lab.audit"
+      ],
+      "started": "2026-11-26T21:55:13.985855+08:00",
+      "finished": "2026-11-26T21:56:17.484334+08:00",
+      "exit_code": 0,
+      "stdout": "19044 rows, 35475 events, 108 review locators; FinMTEB 61 queries / 168 passages; bad qrels=107\n",
+      "stderr": ""
+    },
+    {
+      "module": "finfact_lab.build",
+      "argv": [
+        "D:\\LLM\\finfact-lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "finfact_lab.build"
+      ],
+      "started": "2026-11-26T21:56:17.484334+08:00",
+      "finished": "2026-11-26T21:56:48.770090+08:00",
+      "exit_code": 0,
+      "stdout": "entity: selected 44 / 53 candidates\nnumerical: selected 44 / 1904 candidates\nattribute: selected 44 / 2193 candidates\ntemporal: selected 44 / 1119 candidates\ncompositional: selected 44 / 2084 candidates\n220 groups, 440 rows -> data\\benchmarks\\pilot.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "module": "finfact_lab.checks",
+      "argv": [
+        "D:\\LLM\\finfact-lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "finfact_lab.checks"
+      ],
+      "started": "2026-11-26T21:56:48.770090+08:00",
+      "finished": "2026-11-26T21:56:51.070691+08:00",
+      "exit_code": 0,
+      "stdout": "{\"unique_source_spans\": 440, \"unique_source_docs\": 286, \"selected_docfee_docs\": 132, \"selected_annual_answers\": 308, \"cross_split_keys\": {}, \"cross_split_near_docfee\": 0, \"cross_split_near_annual_answer\": 0, \"rows\": 440, \"groups\": 220, \"issuers\": 180, \"group_splits\": {\"train\": 156, \"test\": 38, \"dev\": 26}, \"categories\": {\"entity\": 44, \"numerical\": 44, \"attribute\": 44, \"temporal\": 44, \"compositional\": 44}, \"controls\": {\"claim_only\": {\"tie\": 26, \"loss\": 8, \"win\": 4, \"n\": 38, \"accuracy_half_tie\": 0.4473684210526316}, \"entity_number_set\": {\"tie\": 38, \"n\": 38, \"accuracy_half_tie\": 0.5}, \"normalized_quantity_set\": {\"tie\": 30, \"win\": 8, \"n\": 38, \"accuracy_half_tie\": 0.6052631578947368}, \"unseen_template\": {\"tie\": 24, \"loss\": 7, \"win\": 7, \"n\": 38, \"accuracy_half_tie\": 0.5}, \"record_vs_ledger\": {\"win\": 31, \"loss\": 7, \"n\": 38, \"accuracy_half_tie\": 0.8157894736842105}, \"ledger_vs_record\": {\"loss\": 33, \"win\": 5, \"n\": 38, \"accuracy_half_tie\": 0.13157894736842105}, \"record_vs_holdout\": {\"loss\": 33, \"win\": 5, \"n\": 38, \"accuracy_half_tie\": 0.13157894736842105}, \"holdout_vs_record\": {\"win\": 29, \"loss\": 9, \"n\": 38, \"accuracy_half_tie\": 0.7631578947368421}}, \"claim_only_row_accuracy\": 0.4868421052631579, \"claim_only_by_category\": {\"attribute\": {\"tie\": 5, \"n\": 5, \"accuracy_half_tie\": 0.5}, \"numerical\": {\"loss\": 6, \"win\": 2, \"n\": 8, \"accuracy_half_tie\": 0.25}, \"compositional\": {\"tie\": 5, \"n\": 5, \"accuracy_half_tie\": 0.5}, \"temporal\": {\"tie\": 8, \"n\": 8, \"accuracy_half_tie\": 0.5}, \"entity\": {\"tie\": 8, \"loss\": 2, \"win\": 2, \"n\": 12, \"accuracy_half_tie\": 0.5}}, \"natural\": {\"metric\": {\"win\": 128, \"loss\": 5, \"n\": 133, \"accuracy_half_tie\": 0.9624060150375939}, \"issuers\": 39}, \"surface_by_label\": {\"equivalent\": {\"mean_chars\": 68.72272727272727, \"mean_numbers\": 4.627272727272727, \"mean_punctuation\": 5.109090909090909}, \"non_equivalent\": {\"mean_chars\": 68.71818181818182, \"mean_numbers\": 4.618181818181818, \"mean_punctuation\": 5.109090909090909}}}\n",
+      "stderr": ""
+    },
+    {
+      "module": "pytest",
+      "argv": [
+        "D:\\LLM\\finfact-lab\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "started": "2026-11-26T21:56:51.070691+08:00",
+      "finished": "2026-11-26T21:56:56.642404+08:00",
+      "exit_code": 0,
+      "stdout": "........................                                                 [100%]\n24 passed in 4.85s\n",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    "src/finfact_lab/__init__.py": "5d9fee41a817192cd39638dc0ee3fcef722ff555227bb3c3a804f77ff0528906",
+    "src/finfact_lab/audit.py": "6163a1723c6c9091d70214ea476e2ab374ba174aad9a68ed86fac91c8690dd16",
+    "src/finfact_lab/build.py": "1185eaee601a4a402db4e56b33dd79b5d3c2aa8638b7278b3244650419aaf3b1",
+    "src/finfact_lab/checks.py": "a98b4d81814210fdc0a3dd2f0c5701369c81aa0b12b79032b6a67b83a93aa3cc",
+    "src/finfact_lab/fetch.py": "dcde7827f47b67325c77a3d3162ad96916a22f3641c33c2be1431ae845c83362",
+    "src/finfact_lab/schema.py": "5d2b81cb0caa6ff468f35b784ef7eea437014898224614c3197c9dc3fc282e75",
+    "src/finfact_lab/sources.py": "78d9b527b0b83eb5818aa8a524300f076c396e4516372824b9fff048a42a3656",
+    "tests/test_phase0.py": "5c53365c05b2e665ad26395215711af7352ebfb2c5e495edec7bd37489d50bca",
+    "data/manifests/phase0_sources.json": "f9d41383b4a8980a8329863fe8995ac507560830d2de1e917194c7fe32d49b71",
+    "pyproject.toml": "9be626dcd08cb9a5ea5e629f01f684cd1c48c567554e5487b00a13666e8745de",
+    "data/benchmarks/pilot.jsonl": "514ffd41fcffa8b275190767306d9470d68af8a5703700f0bccdacd8236a52f0",
+    "data/benchmarks/natural_control.jsonl": "faf9041f09c0947b3f6b2a3ee44f69537630b84386b66037f26bb3cde129a439",
+    "reports/phase0/pilot_audit.json": "b8e94efb265993bcd61c6f7effa4f6ed7d03d88d481e3dbbc207455f1a6a71e9",
+    "reports/phase0/source_audit.json": "315df39aead768e10f9e890432fbc3e4d02017396eb3713651fb928aa8a5bcbd",
+    "reports/phase0/docfee_spotcheck.json": "ebea4106b96295fa6f2942c8c2a17b23e1ce4112d1bec07589bc22192da76abf",
+    "reports/phase0/pytest.txt": "0dc098129bee88624426afba23d73f06e9a26b9e2b39bad3fbcf2674afa0386b"
+  },
+  "pre_rebuild_sha256": {
+    "natural_control.jsonl": "faf9041f09c0947b3f6b2a3ee44f69537630b84386b66037f26bb3cde129a439",
+    "pilot.jsonl": "514ffd41fcffa8b275190767306d9470d68af8a5703700f0bccdacd8236a52f0"
+  },
+  "pilot_rebuild_identical": true,
+  "finished": "2026-11-26T21:56:56.684670+08:00"
+}

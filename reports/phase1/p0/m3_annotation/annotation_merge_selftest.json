@@ -1,0 +1,57 @@
+{
+  "scope": "synthetic_only; no actual blind data or human/default inputs read",
+  "run_utc": "2026-11-27T07:11:48.254800+00:00",
+  "script_sha256_lf": "723454a323026d242b6ef8528713889b3e44935c1b0fb9b697a3c724e4de7048",
+  "results": [
+    {
+      "case": "identical_human_judgments",
+      "command": [
+        "scripts\\p0_annotation_merge.py",
+        "--form",
+        ".cache\\p0-annotation-merge\\synthetic_form.csv",
+        "--draft",
+        ".cache\\p0-annotation-merge\\synthetic_draft.csv",
+        "--r1",
+        ".cache\\p0-annotation-merge\\synthetic_r1.csv",
+        "--r2",
+        ".cache\\p0-annotation-merge\\synthetic_r2.csv",
+        "--output-dir",
+        ".cache\\p0-annotation-merge\\identical_human_judgments"
+      ],
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "r1_vs_draft": 1.0,
+      "r2_vs_draft": 1.0,
+      "r1_modified_rows": 0,
+      "r2_modified_rows": 0,
+      "adjudication_rows": 0,
+      "independence_flag": true,
+      "passed": true
+    },
+    {
+      "case": "three_label_disagreements",
+      "command": [
+        "scripts\\p0_annotation_merge.py",
+        "--form",
+        ".cache\\p0-annotation-merge\\synthetic_form.csv",
+        "--draft",
+        ".cache\\p0-annotation-merge\\synthetic_draft.csv",
+        "--r1",
+        ".cache\\p0-annotation-merge\\synthetic_r1.csv",
+        "--r2",
+        ".cache\\p0-annotation-merge\\synthetic_r2.csv",
+        "--output-dir",
+        ".cache\\p0-annotation-merge\\three_label_disagreements"
+      ],
+      "agreement": 0.925,
+      "kappa": 0.85,
+      "r1_vs_draft": 1.0,
+      "r2_vs_draft": 0.925,
+      "r1_modified_rows": 0,
+      "r2_modified_rows": 3,
+      "adjudication_rows": 3,
+      "independence_flag": false,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "build_repro": {
+    "rebuilt_sha256": "514ffd41fcffa8b275190767306d9470d68af8a5703700f0bccdacd8236a52f0",
+    "disk_sha256": "514ffd41fcffa8b275190767306d9470d68af8a5703700f0bccdacd8236a52f0",
+    "identical": true,
+    "rebuilt_rows": 440,
+    "disk_rows": 440,
+    "diff_lines": 0
+  },
+  "qwen_tok_and_hf": {
+    "post_processor": {
+      "type": "Sequence",
+      "processors": [
+        {
+          "type": "ByteLevel",
+          "add_prefix_space": false,
+          "trim_offsets": false,
+          "use_regex": false
+        },
+        {
+          "type": "TemplateProcessing",
+          "single": [
+            {
+              "Sequence": {
+                "id": "A",
+                "type_id": 0
+              }
+            },
+            {
+              "SpecialToken": {
+                "id": "<|endoftext|>",
+                "type_id": 0
+              }
+            }
+          ],
+          "pair": [
+            {
+              "Sequence": {
+                "id": "A",
+                "type_id": 0
+              }
+            },
+            {
+              "Sequence": {
+                "id": "B",
+                "type_id": 0
+              }
+            },
+            {
+              "SpecialToken": {
+                "id": "<|endoftext|>",
+                "type_id": 0
+              }
+            }
+          ],
+          "special_tokens": {
+            "<|endoftext|>": {
+              "id": "<|endoftext|>",
+              "ids": [
+                151643
+              ],
+              "tokens": [
+                "<|endoftext|>"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "added_tokens_sample": [
+      "<|endoftext|>",
+      "<|im_start|>",
+      "<|im_end|>",
+      "<|object_ref_start|>",
+      "<|object_ref_end|>",
+      "<|box_start|>",
+      "<|box_end|>",
+      "<|quad_start|>",
+      "<|quad_end|>",
+      "<|vision_start|>",
+      "<|vision_end|>",
+      "<|vision_pad|>",
+      "<|image_pad|>",
+      "<|video_pad|>",
+      "<tool_call>",
+      "</tool_call>",
+      "<|fim_prefix|>",
+      "<|fim_middle|>",
+      "<|fim_suffix|>",
+      "<|fim_pad|>"
+    ],
+    "enc_with_special_last_tokens": [
+      "èĤ¡",
+      "ãĢĤ",
+      "<|endoftext|>"
+    ],
+    "enc_no_special_last_tokens": [
+      "0",
+      "èĤ¡",
+      "ãĢĤ"
+    ],
+    "adds_eos_automatically": true,
+    "hf_revision_http": "200",
+    "hf_revision_sha": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+  },
+  "pilot_deep": {
+    "numerical_stats": {
+      "pos_has_decimal": 37,
+      "neg_has_decimal": 35,
+      "pos_has_wan": 44,
+      "neg_has_wan": 44,
+      "neg_over_pos_ratio": {
+        "0.1": 10,
+        "10": 34
+      }
+    },
+    "haozhi_line_15035": {
+      "doc_id": null,
+      "snippet": "证券代码：300503 证券简称：昊志机电 公告编号：2021-046<br> 广州市昊志机电股份有限公司<br> 关于公司股东部分股份质押及解除质押的公告<br> 本公司及董事会全体成员保证信息披露的内容真实、准确、完整，没有虚假<br> 记载、误导性陈述或者重大遗漏。<br> 广州市昊志机电股份有限公司（以下简称“公司”）持股 5%以上股东汤丽<br> 君女士于 2017 年 12 月8 日将其持有的公司股份 630万股质押给南京证",
+      "events": [
+        {
+          "event_type": "股权质押",
+          "接收方": "南京证券股份有限公司",
+          "质押开始日期": "2017 年 12 月8 日",
+          "质押结束日期": "2021 年 5 月 16 日",
+          "质押方": "汤丽君",
+          "质押金额": "780"
+        },
+        {
+          "event_type": "股权质押",
+          "接收方": "南京证券",
+          "质押开始日期": "2019 年 4 月 16 日",
+          "质押结束日期": "",
+          "质押方": "汤丽君",
+          "质押金额": "150"
+        }
+      ]
+    },
+    "spot_examples": {
+      "25": {
+        "member": "train.jsonl",
+        "line": 10788,
+        "category": "股东增持",
+        "role": "增持金额",
+        "value": "19,469,208",
+        "context": "通过上海证券交易所证券交易系统以集中竞价交易方式累计增持公司股份19,469,208股，累计增持金额人民币53,099,264.66元，增持比例达到",
+        "found": true
+      },
+      "36": {
+        "member": "train.jsonl",
+        "line": 13364,
+        "category": "股权冻结",
+        "role": "冻结金额",
+        "value": "32,703.8 万元",
+        "context": "的正常生产经营，上述账户非公司主要银行账户），母公司被冻结额度为32,703.8万元，实际被冻结金额206.47万元；公司持有的西藏拉萨啤酒有限公司",
+        "found": true
+      },
+      "78": {
+        "member": "train.jsonl",
+        "line": 913,
+        "category": "重大对外赔付",
+        "role": "赔付金额",
+        "value": "15.86 亿元",
+        "context": "29号）。今日，公司披露上述诉讼一审判决结果，一审法院判令公司在15.86亿元范围内对华翔投资不能清偿债务的二分之一部分承担赔偿责任，并在79",
+        "found": true
+      }
+    },
+    "pilot_audit_vs_current_checks_py": {
+      "extra_keys_in_current_code": [
+        "cross_split_near_annual_answer",
+        "selected_annual_answers"
+      ],
+      "changed_values": {}
+    }
+  }
+}

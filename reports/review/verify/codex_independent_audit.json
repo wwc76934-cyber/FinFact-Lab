@@ -1,0 +1,1249 @@
+{
+  "file_audit": {
+    "cpu_run_hash_mismatches": {},
+    "manifest_mismatches": {},
+    "dfree_old_zip": {
+      "valid_zip": false,
+      "error": "File is not a zip file"
+    },
+    "docfee_pinned_zip": {
+      "bytes": 29343251,
+      "git_blob_sha1": "e0befa3d5b5d80dc54241cc59ea59a9e0aa21f0b",
+      "crc_bad_member": null,
+      "member_md5": {
+        "test.jsonl": "0d3023765b97fa1ac8b920e2c8a8bde2",
+        "train.jsonl": "bdead34ccc0a55581d811ee15a79ba4a"
+      },
+      "member_lines": {
+        "test.jsonl": 800,
+        "train.jsonl": 18244
+      }
+    },
+    "spotcheck_csv_rows": 108,
+    "spotcheck_label_counts": {
+      "首个命中不足以确认角色": 16,
+      "窗口可读；仍需全文核对": 30,
+      "口径/状态/方向须回查": 25,
+      "股数单位（金额角色）": 21,
+      "表格展平，列或单位须回查": 15,
+      "缺少可审论元": 1
+    },
+    "spotcheck_event_type_counts": {
+      "破产清算": 12,
+      "股东减持": 12,
+      "股东增持": 12,
+      "股权冻结": 12,
+      "股权质押": 12,
+      "重大安全事故": 12,
+      "重大对外赔付": 12,
+      "重大资产损失": 12,
+      "高层死亡": 12
+    },
+    "finmteb_disc_independent": {
+      "corpus_rows": 168,
+      "queries_rows": 61,
+      "default_rows": 168,
+      "missing_query_rows": 107,
+      "missing_corpus_rows": 0,
+      "distinct_default_qids": 168
+    },
+    "cfqa_independent": {
+      "zhu_rows": 500,
+      "zhu_nonempty_answer": 249,
+      "zhu_distinct_filename": 64,
+      "gan_train_rows": 7250,
+      "gan_train_codes": 372,
+      "gan_test_rows": 2100,
+      "gan_test_codes": 113
+    }
+  },
+  "pilot_audit": {
+    "pilot_rows": 440,
+    "pilot_groups": 220,
+    "natural_rows": 133,
+    "missing_17_fields": {},
+    "null_17_fields": {
+      "publish_time": 440,
+      "effective_time": 176
+    },
+    "by_cat_source": {
+      "entity": {
+        "DocFEE": 44
+      },
+      "numerical": {
+        "DocFEE": 44
+      },
+      "attribute": {
+        "CFQA-Gan": 44
+      },
+      "temporal": {
+        "CFQA-Gan": 44
+      },
+      "compositional": {
+        "CFQA-Gan": 44
+      }
+    },
+    "by_cat_split": {
+      "entity": {
+        "train": 24,
+        "test": 12,
+        "dev": 8
+      },
+      "numerical": {
+        "test": 8,
+        "train": 30,
+        "dev": 6
+      },
+      "attribute": {
+        "test": 5,
+        "train": 35,
+        "dev": 4
+      },
+      "temporal": {
+        "test": 8,
+        "train": 31,
+        "dev": 5
+      },
+      "compositional": {
+        "train": 36,
+        "test": 5,
+        "dev": 3
+      }
+    },
+    "by_cat_template": {
+      "entity": {
+        "ledger": 24,
+        "record": 20
+      },
+      "numerical": {
+        "ledger": 23,
+        "record": 21
+      },
+      "attribute": {
+        "record": 29,
+        "ledger": 15
+      },
+      "temporal": {
+        "record": 22,
+        "ledger": 22
+      },
+      "compositional": {
+        "record": 27,
+        "ledger": 17
+      }
+    },
+    "verify_current_code": {
+      "unique_source_spans": 440,
+      "unique_source_docs": 286,
+      "selected_docfee_docs": 132,
+      "selected_annual_answers": 308,
+      "cross_split_keys": {},
+      "cross_split_near_docfee": 0,
+      "cross_split_near_annual_answer": 0
+    },
+    "anomalies_count": 6,
+    "anomalies_sample": [
+      {
+        "gid": "008cbc9f30a5d85ce409",
+        "cat": "attribute",
+        "issue": "potentially noisy attribute: 本期内部开发支出增长额",
+        "evidence": "中科星图2021年本期内部开发支出增长额为：16632066.49元"
+      },
+      {
+        "gid": "570c4250633775b53f22",
+        "cat": "attribute",
+        "issue": "potentially noisy attribute: 民用产品收入变动比率",
+        "evidence": "2020年科思科技民用产品收入变动比率为：139.59%"
+      },
+      {
+        "gid": "01c7ae99c693df8fca27",
+        "cat": "compositional",
+        "issue": "potentially noisy attribute: 公允价值变动损益占总利润的比例",
+        "evidence": "帝欧家居2022年的公允价值变动损益占总利润的比例是0.55%"
+      },
+      {
+        "gid": "01c7ae99c693df8fca27",
+        "cat": "compositional",
+        "issue": "potentially noisy attribute: 公允价值变动损益占总利润的比例",
+        "evidence": "帝欧家居2022年的公允价值变动损益占总利润的比例是0.55%"
+      },
+      {
+        "gid": "19ed2db129484d062c67",
+        "cat": "compositional",
+        "issue": "potentially noisy attribute: 非流动资产处置损益（包括已计提资产减值准备的冲销部分）",
+        "evidence": "飞力达2019年非流动资产处置损益（包括已计提资产减值准备的冲销部分）为498153.27元"
+      },
+      {
+        "gid": "19ed2db129484d062c67",
+        "cat": "compositional",
+        "issue": "potentially noisy attribute: 非流动资产处置损益（包括已计提资产减值准备的冲销部分）",
+        "evidence": "飞力达2019年非流动资产处置损益（包括已计提资产减值准备的冲销部分）为498153.27元"
+      }
+    ],
+    "samples_by_cat": {
+      "entity": [
+        {
+          "group_id": "00a530387b7db3e8ad69",
+          "split": "train",
+          "template": "ledger",
+          "anchor_text": "张桂丰的股份质押的接收方为兴业证券股份有限公司；方大集团的股份质押的接收方为中国进出口银行辽宁省分行。",
+          "pos_query_text": "就该事项的方大集团而言，股份质押的接收方记为中国进出口银行辽宁省分行；就该事项的张桂丰而言，股份质押的接收方记为兴业证券股份有限公司。",
+          "neg_query_text": "就该事项的方大集团而言，股份质押的接收方记为兴业证券股份有限公司；就该事项的张桂丰而言，股份质押的接收方记为中国进出口银行辽宁省分行。",
+          "evidence_texts": [
+            "张 桂 丰 先 生 将 其 持 有 公 司 的 无 限 售 流 通 股<br> 14,000,000 股质押给兴业证券股份有限公司",
+            "方大集团于2020年5月29日将其持有的公司股份87,000,000股质押给中国进<br>出口银行辽宁省分行"
+          ],
+          "source_doc_ids": [
+            "DocFEE/train.jsonl/13714",
+            "DocFEE/train.jsonl/18125"
+          ]
+        },
+        {
+          "group_id": "16ceb3f6a336b5f26711",
+          "split": "train",
+          "template": "record",
+          "anchor_text": "上海大众企业管理有限公司的股份质押的接收方为交通银行股份有限公司上海市分行；朱文怡的股份质押的接收方为中信建投证券股份有限公司。",
+          "pos_query_text": "朱文怡（该事项），股份质押的接收方：中信建投证券股份有限公司；上海大众企业管理有限公司（该事项），股份质押的接收方：交通银行股份有限公司上海市分行。",
+          "neg_query_text": "朱文怡（该事项），股份质押的接收方：交通银行股份有限公司上海市分行；上海大众企业管理有限公司（该事项），股份质押的接收方：中信建投证券股份有限公司。",
+          "evidence_texts": [
+            "上海大众企业管理有限公司将其所持有的本公司股权 2300万股质押给交<br>通银行股份有限公司上海市分行",
+            "朱文怡将其持有的 10,460,000 股公司股份质押给中信建<br> 投证券股份有限公司"
+          ],
+          "source_doc_ids": [
+            "DocFEE/train.jsonl/3344",
+            "DocFEE/train.jsonl/14753"
+          ]
+        },
+        {
+          "group_id": "1854f7731bbcb0f50bd0",
+          "split": "test",
+          "template": "record",
+          "anchor_text": "郭志彦的股份质押的接收方为中原信托有限公司；吴体芳的股份质押的接收方为兴业证券股份有限公司。",
+          "pos_query_text": "吴体芳（该事项），股份质押的接收方：兴业证券股份有限公司；郭志彦（该事项），股份质押的接收方：中原信托有限公司。",
+          "neg_query_text": "吴体芳（该事项），股份质押的接收方：中原信托有限公司；郭志彦（该事项），股份质押的接收方：兴业证券股份有限公司。",
+          "evidence_texts": [
+            "郭志彦先生将其所持有的无限售流通股 11,627,908 股（占公司总股<br>本的 1.15%）质押给中原信托有限公司",
+            "吴体芳先生将其所持有的公司 5750000股限售流通股质押给<br>兴业证券股份有限公司"
+          ],
+          "source_doc_ids": [
+            "DocFEE/train.jsonl/7625",
+            "DocFEE/train.jsonl/1338"
+          ]
+        }
+      ],
+      "numerical": [
+        {
+          "group_id": "000b46244187145a19be",
+          "split": "test",
+          "template": "ledger",
+          "anchor_text": "房小红的持有公司股份为28,160,000股。",
+          "pos_query_text": "就该事项的房小红而言，持有公司股份记为2816万股。",
+          "neg_query_text": "就该事项的房小红而言，持有公司股份记为281.6万股。",
+          "evidence_texts": [
+            "房小红女士持有公司股份28,160,000股"
+          ],
+          "source_doc_ids": [
+            "DocFEE/train.jsonl/3984"
+          ]
+        },
+        {
+          "group_id": "005349453a146840e271",
+          "split": "train",
+          "template": "ledger",
+          "anchor_text": "张颖的持有公司股份为234,538股。",
+          "pos_query_text": "就该事项的张颖而言，持有公司股份记为23.4538万股。",
+          "neg_query_text": "就该事项的张颖而言，持有公司股份记为234.538万股。",
+          "evidence_texts": [
+            "张颖女士持有公司股份234,538股"
+          ],
+          "source_doc_ids": [
+            "DocFEE/train.jsonl/16932"
+          ]
+        },
+        {
+          "group_id": "005d40a15ba6cf47d512",
+          "split": "train",
+          "template": "ledger",
+          "anchor_text": "王素荣的持有公司股份为509,754股。",
+          "pos_query_text": "就该事项的王素荣而言，持有公司股份记为50.9754万股。",
+          "neg_query_text": "就该事项的王素荣而言，持有公司股份记为509.754万股。",
+          "evidence_texts": [
+            "王素荣持有本公司股份 509,754 股"
+          ],
+          "source_doc_ids": [
+            "DocFEE/train.jsonl/9388"
+          ]
+        }
+      ],
+      "attribute": [
+        {
+          "group_id": "000629805565c363d20b",
+          "split": "test",
+          "template": "record",
+          "anchor_text": "2022年金达威的营业收入（按分行业）的营养和保健品占营业收入的比重为97.53%；2022年金达威的长期借款占总资产的比例为4.01%。",
+          "pos_query_text": "金达威（2022年），长期借款占总资产的比例：4.01%；金达威（2022年），营业收入（按分行业）的营养和保健品占营业收入的比重：97.53%。",
+          "neg_query_text": "金达威（2022年），长期借款占总资产的比例：97.53%；金达威（2022年），营业收入（按分行业）的营养和保健品占营业收入的比重：4.01%。",
+          "evidence_texts": [
+            "金达威2022年的营业收入（按分行业）的营养和保健品占营业收入的比重为97.53%",
+            "金达威2022年的长期借款占总资产的比例是4.01%"
+          ],
+          "source_doc_ids": [
+            "annual/002626/2022",
+            "annual/002626/2022"
+          ]
+        },
+        {
+          "group_id": "0011027a2133132d145f",
+          "split": "train",
+          "template": "ledger",
+          "anchor_text": "2021年海天味业的东部区域的营业收入为4817801203.9元；2021年海天味业的线上渠道的营业收入为704230950.66元。",
+          "pos_query_text": "就2021年的海天味业而言，线上渠道的营业收入记为704230950.66元；就2021年的海天味业而言，东部区域的营业收入记为4817801203.9元。",
+          "neg_query_text": "就2021年的海天味业而言，线上渠道的营业收入记为4817801203.9元；就2021年的海天味业而言，东部区域的营业收入记为704230950.66元。",
+          "evidence_texts": [
+            "海天味业2021年东部区域的营业收入为4817801203.9元",
+            "海天味业2021年线上渠道的营业收入为704230950.66元"
+          ],
+          "source_doc_ids": [
+            "annual/603288/2021",
+            "annual/603288/2021"
+          ]
+        },
+        {
+          "group_id": "0074a2f33860df463175",
+          "split": "train",
+          "template": "record",
+          "anchor_text": "2021年新华医疗的研发费用为295979604.28元；2021年新华医疗的递延收益为53686029.39元。",
+          "pos_query_text": "新华医疗（2021年），递延收益：53686029.39元；新华医疗（2021年），研发费用：295979604.28元。",
+          "neg_query_text": "新华医疗（2021年），递延收益：295979604.28元；新华医疗（2021年），研发费用：53686029.39元。",
+          "evidence_texts": [
+            "新华医疗2021年研发费用为295979604.28元",
+            "新华医疗2021年递延收益为53686029.39元"
+          ],
+          "source_doc_ids": [
+            "annual/600587/2021",
+            "annual/600587/2021"
+          ]
+        }
+      ],
+      "temporal": [
+        {
+          "group_id": "0028dfa18199a00ec489",
+          "split": "test",
+          "template": "record",
+          "anchor_text": "2019年康德莱的委托出口的营业收入为106702364.49元；2021年康德莱的委托出口的营业收入为269381401.61元。",
+          "pos_query_text": "康德莱（2021年），委托出口的营业收入：269381401.61元；康德莱（2019年），委托出口的营业收入：106702364.49元。",
+          "neg_query_text": "康德莱（2021年），委托出口的营业收入：106702364.49元；康德莱（2019年），委托出口的营业收入：269381401.61元。",
+          "evidence_texts": [
+            "康德莱公司2019年委托出口的营业收入是106702364.49元。",
+            "康德莱公司2021年委托出口的营业收入是269381401.61元。"
+          ],
+          "source_doc_ids": [
+            "annual/603987/2019",
+            "annual/603987/2021"
+          ]
+        },
+        {
+          "group_id": "004b70e11d2428d4acf0",
+          "split": "train",
+          "template": "ledger",
+          "anchor_text": "2021年长源东谷的应收政府的补助为15,747,000.00元；2022年长源东谷的应收政府的补助为12,969,000.00元。",
+          "pos_query_text": "就2022年的长源东谷而言，应收政府的补助记为12,969,000.00元；就2021年的长源东谷而言，应收政府的补助记为15,747,000.00元。",
+          "neg_query_text": "就2022年的长源东谷而言，应收政府的补助记为15,747,000.00元；就2021年的长源东谷而言，应收政府的补助记为12,969,000.00元。",
+          "evidence_texts": [
+            "2021年长源东谷公司应收政府的补助有15,747,000.00元。",
+            "2022年长源东谷公司应收政府的补助有12,969,000.00元。"
+          ],
+          "source_doc_ids": [
+            "annual/603950/2021",
+            "annual/603950/2022"
+          ]
+        },
+        {
+          "group_id": "007070a66215f9511562",
+          "split": "train",
+          "template": "record",
+          "anchor_text": "2019年新华医疗的基本每股收益为2.12元/股；2021年新华医疗的基本每股收益为1.37元/股。",
+          "pos_query_text": "新华医疗（2021年），基本每股收益：1.37元/股；新华医疗（2019年），基本每股收益：2.12元/股。",
+          "neg_query_text": "新华医疗（2021年），基本每股收益：2.12元/股；新华医疗（2019年），基本每股收益：1.37元/股。",
+          "evidence_texts": [
+            "新华医疗2019年基本每股收益为2.12元/股",
+            "新华医疗2021年基本每股收益为1.37元/股"
+          ],
+          "source_doc_ids": [
+            "annual/600587/2019",
+            "annual/600587/2021"
+          ]
+        }
+      ],
+      "compositional": [
+        {
+          "group_id": "0018a7e6a758ac853283",
+          "split": "train",
+          "template": "record",
+          "anchor_text": "2022年天桥起重的投资活动现金流出小计为568649225.05元；2022年天桥起重的筹资活动产生的现金流量净额为-221201827.9元；2019年天桥起重的投资活动现金流出小计为1629318148.4元。",
+          "pos_query_text": "天桥起重（2019年），投资活动现金流出小计：1629318148.4元；天桥起重（2022年），筹资活动产生的现金流量净额：-221201827.9元；天桥起重（2022年），投资活动现金流出小计：568649225.05元。",
+          "neg_query_text": "天桥起重（2019年），投资活动现金流出小计：1629318148.4元；天桥起重（2022年），筹资活动产生的现金流量净额：568649225.05元；天桥起重（2022年），投资活动现金流出小计：-221201827.9元。",
+          "evidence_texts": [
+            "天桥起重2022年投资活动现金流出小计是568649225.05元",
+            "天桥起重2022年筹资活动产生的现金流量净额是-221201827.9元",
+            "天桥起重2019年投资活动现金流出小计是1629318148.4元"
+          ],
+          "source_doc_ids": [
+            "annual/002523/2022",
+            "annual/002523/2022",
+            "annual/002523/2019"
+          ]
+        },
+        {
+          "group_id": "001bb2eaee41741cc059",
+          "split": "test",
+          "template": "ledger",
+          "anchor_text": "2019年金达威的无形资产金额为379355167.59元；2019年金达威的商誉金额为528345135.8元；2020年金达威的无形资产金额为396093888.58元。",
+          "pos_query_text": "就2020年的金达威而言，无形资产金额记为396093888.58元；就2019年的金达威而言，商誉金额记为528345135.8元；就2019年的金达威而言，无形资产金额记为379355167.59元。",
+          "neg_query_text": "就2020年的金达威而言，无形资产金额记为396093888.58元；就2019年的金达威而言，商誉金额记为379355167.59元；就2019年的金达威而言，无形资产金额记为528345135.8元。",
+          "evidence_texts": [
+            "金达威2019年的无形资产金额是379355167.59元",
+            "金达威2019年的商誉金额是528345135.8元",
+            "金达威2020年的无形资产金额是396093888.58元"
+          ],
+          "source_doc_ids": [
+            "annual/002626/2019",
+            "annual/002626/2019",
+            "annual/002626/2020"
+          ]
+        },
+        {
+          "group_id": "00363ce1294e7a379db6",
+          "split": "train",
+          "template": "record",
+          "anchor_text": "2021年海天味业的所得税影响额为70624913.41元；2021年海天味业的食品制造业的营业成本为14209092734.96元；2019年海天味业的所得税影响额为-79388081.23元。",
+          "pos_query_text": "海天味业（2019年），所得税影响额：-79388081.23元；海天味业（2021年），食品制造业的营业成本：14209092734.96元；海天味业（2021年），所得税影响额：70624913.41元。",
+          "neg_query_text": "海天味业（2019年），所得税影响额：-79388081.23元；海天味业（2021年），食品制造业的营业成本：70624913.41元；海天味业（2021年），所得税影响额：14209092734.96元。",
+          "evidence_texts": [
+            "海天味业2021年所得税影响额为70624913.41元",
+            "海天味业2021年食品制造业的营业成本为14209092734.96元",
+            "海天味业2019年所得税影响额为-79388081.23元"
+          ],
+          "source_doc_ids": [
+            "annual/603288/2021",
+            "annual/603288/2021",
+            "annual/603288/2019"
+          ]
+        }
+      ]
+    },
+    "natural_sample": [
+      {
+        "company_id": "000049",
+        "query": "2019年生产经营是否正常？",
+        "positive": "德赛电池公司2019年的营业收入18442687582.11；同比前一年增长6.92%。故报告期内公司的生产经营是正常的。",
+        "other_period": "德赛电池公司2020年的营业收入19397824463.66；同比前一年增长5.18%。故报告期内公司的生产经营是正常的。",
+        "row_ids": [
+          306,
+          307
+        ],
+        "pages": [
+          [
+            [
+              7
+            ],
+            [
+              13
+            ],
+            [
+              15
+            ]
+          ],
+          [
+            [
+              7
+            ],
+            [
+              13
+            ],
+            [
+              14
+            ],
+            [
+              15
+            ]
+          ]
+        ],
+        "source_url": "https://github.com/ygan/CFQA/blob/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_test.json",
+        "origin_type": "upstream_qa_pair",
+        "query_year": "2019",
+        "other_year": "2020"
+      },
+      {
+        "company_id": "000404",
+        "query": "2019年应交税费多少？",
+        "positive": "2019年长虹华意公司应交税费年末余额为21536939.77元。",
+        "other_period": "2020年长虹华意公司应交税费年末余额为39727525.01元。",
+        "row_ids": [
+          746,
+          747
+        ],
+        "pages": [
+          [
+            [
+              22
+            ]
+          ],
+          [
+            [
+              22
+            ]
+          ]
+        ],
+        "source_url": "https://github.com/ygan/CFQA/blob/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_test.json",
+        "origin_type": "upstream_qa_pair",
+        "query_year": "2019",
+        "other_year": "2020"
+      },
+      {
+        "company_id": "000561",
+        "query": "2019年主要费用来源",
+        "positive": "烽火电子公司2019年主要费用支出来源于管理费用和研发费用分别为210935262.33元、192942824.65元。",
+        "other_period": "烽火电子公司2020年主要费用支出来源于管理费用和研发费用分别为220278849.30元、207006860.22元。",
+        "row_ids": [
+          78,
+          79
+        ],
+        "pages": [
+          [
+            [
+              14
+            ]
+          ],
+          [
+            [
+              15
+            ]
+          ]
+        ],
+        "source_url": "https://github.com/ygan/CFQA/blob/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_test.json",
+        "origin_type": "upstream_qa_pair",
+        "query_year": "2019",
+        "other_year": "2020"
+      },
+      {
+        "company_id": "000561",
+        "query": "2019年加权平均净资产收益率是多少",
+        "positive": "烽火电子公司2019年加权平均净资产收益率为6.38%。",
+        "other_period": "烽火电子公司2020年加权平均净资产收益率为6.36%。",
+        "row_ids": [
+          70,
+          71
+        ],
+        "pages": [
+          [
+            [
+              6
+            ],
+            [
+              154
+            ]
+          ],
+          [
+            [
+              7
+            ],
+            [
+              150
+            ]
+          ]
+        ],
+        "source_url": "https://github.com/ygan/CFQA/blob/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_test.json",
+        "origin_type": "upstream_qa_pair",
+        "query_year": "2019",
+        "other_year": "2020"
+      },
+      {
+        "company_id": "000561",
+        "query": "2019年存在什么重大资产变更",
+        "positive": "烽火电子公司2019年的在建工程增加46.61%，货币资金增加44.81%，预付款项增加34.85%，其他应收款增加 116.75%。",
+        "other_period": "烽火电子公司2020年的在建工程增加 52.30%，预付款项增加 30.55%，其他应收款增加71.58%，长期待摊费用下降 46.07% ，应交税费增加 63.73%。",
+        "row_ids": [
+          74,
+          75
+        ],
+        "pages": [
+          [
+            [
+              8
+            ]
+          ],
+          [
+            [
+              9
+            ]
+          ]
+        ],
+        "source_url": "https://github.com/ygan/CFQA/blob/61c9ec3c4335d0411a1735cd228af8b3ead114fc/dataset/split_by_company/split_by_company_test.json",
+        "origin_type": "upstream_qa_pair",
+        "query_year": "2019",
+        "other_year": "2020"
+      }
+    ]
+  },
+  "lit_audit": {
+    "row_count": 22,
+    "fieldnames": [
+      "论文名",
+      "时间",
+      "出处",
+      "研究问题",
+      "数据集",
+      "架构",
+      "核心算法",
+      "作者报告的结论",
+      "迁移局限或证据边界",
+      "与本项目关系",
+      "潜在重复",
+      "论文链接",
+      "代码或作者资源",
+      "核验范围"
+    ],
+    "matrix_url_checks": [
+      {
+        "row": 1,
+        "paper": "FinMTEB: Finance Massive Text Embedding Benchmark",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2025.emnlp-main.179/",
+        "result": {
+          "url": "https://aclanthology.org/2025.emnlp-main.179/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2025.emnlp-main.179/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "FinMTEB: Finance Massive Text Embedding Benchmark - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 1,
+        "paper": "FinMTEB: Finance Massive Text Embedding Benchmark",
+        "col": "代码或作者资源",
+        "url": "https://github.com/yixuantt/FinMTEB",
+        "result": {
+          "url": "https://github.com/yixuantt/FinMTEB",
+          "http_code": 200,
+          "final_url": "https://github.com/yixuantt/FinMTEB",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - yixuantt/FinMTEB: FinMTEB: Finance Massive Text Embedding Benchmark (EMNLP 2025 Main) · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 2,
+        "paper": "Revealing the Numeracy Gap: An Empirical Investigation of Text Embedding Models",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2026.findings-eacl.289/",
+        "result": {
+          "url": "https://aclanthology.org/2026.findings-eacl.289/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2026.findings-eacl.289/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "Revealing the Numeracy Gap: An Empirical Investigation of Text Embedding Models - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 3,
+        "paper": "NASH: Numerically Aware Scoring Heuristic for Robust Semantic Similarity",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2026.findings-acl.1119/",
+        "result": {
+          "url": "https://aclanthology.org/2026.findings-acl.1119/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2026.findings-acl.1119/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "NASH: Numerically Aware Scoring Heuristic for Robust Semantic Similarity - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 3,
+        "paper": "NASH: Numerically Aware Scoring Heuristic for Robust Semantic Similarity",
+        "col": "代码或作者资源",
+        "url": "https://github.com/cnclabs/codes.fin.bertscore",
+        "result": {
+          "url": "https://github.com/cnclabs/codes.fin.bertscore",
+          "http_code": 200,
+          "final_url": "https://github.com/cnclabs/codes.fin.nash",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - cnclabs/codes.fin.nash · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 4,
+        "paper": "When FEVER Meets Finance: A Controlled Benchmark Reveals Overlap-Driven Financial Claim Verification",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2026.finnlp-1.42/",
+        "result": {
+          "url": "https://aclanthology.org/2026.finnlp-1.42/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2026.finnlp-1.42/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "When FEVER Meets Finance: A Controlled Benchmark Reveals Overlap-Driven Financial Claim Verification - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 4,
+        "paper": "When FEVER Meets Finance: A Controlled Benchmark Reveals Overlap-Driven Financial Claim Verification",
+        "col": "代码或作者资源",
+        "url": "https://github.com/suprabhatrapolu/factverify-benchmark",
+        "result": {
+          "url": "https://github.com/suprabhatrapolu/factverify-benchmark",
+          "http_code": 200,
+          "final_url": "https://github.com/suprabhatrapolu/factverify-benchmark",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - suprabhatrapolu/factverify-benchmark · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 5,
+        "paper": "CFQA: A Chinese Financial Question Answering Benchmark from Corporate Annual Reports",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2026.fnp-1.3/",
+        "result": {
+          "url": "https://aclanthology.org/2026.fnp-1.3/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2026.fnp-1.3/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "CFQA: A Chinese Financial Question Answering Benchmark from Corporate Annual Reports - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 5,
+        "paper": "CFQA: A Chinese Financial Question Answering Benchmark from Corporate Annual Reports",
+        "col": "代码或作者资源",
+        "url": "https://github.com/zhutianning/Hallucination-detection-for-RAG",
+        "result": {
+          "url": "https://github.com/zhutianning/Hallucination-detection-for-RAG",
+          "http_code": 200,
+          "final_url": "https://github.com/zhutianning/Hallucination-detection-for-RAG",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - zhutianning/Hallucination-detection-for-RAG: This project aims to design and implement a hallucination detection and evaluation pipeline for Retrieval- Augmented Generation (RAG) systems proc",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 6,
+        "paper": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2004.12832",
+        "result": {
+          "url": "https://arxiv.org/abs/2004.12832",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2004.12832",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2004.12832] ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 6,
+        "paper": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+        "col": "代码或作者资源",
+        "url": "https://github.com/stanford-futuredata/ColBERT",
+        "result": {
+          "url": "https://github.com/stanford-futuredata/ColBERT",
+          "http_code": 200,
+          "final_url": "https://github.com/stanford-futuredata/ColBERT",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - stanford-futuredata/ColBERT: ColBERT: state-of-the-art neural search (SIGIR&#39;20, TACL&#39;21, NeurIPS&#39;21, NAACL&#39;22, CIKM&#39;22, ACL&#39;23, EMNLP&#39;23) · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 7,
+        "paper": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2402.03216",
+        "result": {
+          "url": "https://arxiv.org/abs/2402.03216",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2402.03216",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2402.03216] M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 7,
+        "paper": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+        "col": "代码或作者资源",
+        "url": "https://github.com/FlagOpen/FlagEmbedding",
+        "result": {
+          "url": "https://github.com/FlagOpen/FlagEmbedding",
+          "http_code": 200,
+          "final_url": "https://github.com/FlagOpen/FlagEmbedding",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - FlagOpen/FlagEmbedding: Retrieval and Retrieval-augmented LLMs · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 8,
+        "paper": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2506.05176",
+        "result": {
+          "url": "https://arxiv.org/abs/2506.05176",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2506.05176",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2506.05176] Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 8,
+        "paper": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+        "col": "代码或作者资源",
+        "url": "https://github.com/QwenLM/Qwen3-Embedding",
+        "result": {
+          "url": "https://github.com/QwenLM/Qwen3-Embedding",
+          "http_code": 200,
+          "final_url": "https://github.com/QwenLM/Qwen3-Embedding",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - QwenLM/Qwen3-Embedding · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 9,
+        "paper": "Designing and Interpreting Probes with Control Tasks",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/D19-1275/",
+        "result": {
+          "url": "https://aclanthology.org/D19-1275/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/D19-1275/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "Designing and Interpreting Probes with Control Tasks - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 9,
+        "paper": "Designing and Interpreting Probes with Control Tasks",
+        "col": "代码或作者资源",
+        "url": "https://github.com/john-hewitt/control-tasks",
+        "result": {
+          "url": "https://github.com/john-hewitt/control-tasks",
+          "http_code": 200,
+          "final_url": "https://github.com/john-hewitt/control-tasks",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - john-hewitt/control-tasks: Repository describing example random control tasks for designing and interpreting neural probes · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 10,
+        "paper": "A dataset for document level Chinese financial event extraction",
+        "col": "论文链接",
+        "url": "https://www.nature.com/articles/s41597-025-05083-9",
+        "result": {
+          "url": "https://www.nature.com/articles/s41597-025-05083-9",
+          "http_code": 200,
+          "final_url": "https://www.nature.com/articles/s41597-025-05083-9?error=cookies_not_supported&code=75dc8c90-b77c-428b-9cce-903acdfde89c",
+          "content_type": "text/html; charset=utf-8",
+          "title": "A dataset for document level Chinese financial event extraction | Scientific Data",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 10,
+        "paper": "A dataset for document level Chinese financial event extraction",
+        "col": "代码或作者资源",
+        "url": "https://github.com/tongzhou21/DocFEE",
+        "result": {
+          "url": "https://github.com/tongzhou21/DocFEE",
+          "http_code": 200,
+          "final_url": "https://github.com/tongzhou21/DocFEE",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - tongzhou21/DocFEE · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 11,
+        "paper": "Document-level Event Extraction via Parallel Prediction Networks",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2021.acl-long.492/",
+        "result": {
+          "url": "https://aclanthology.org/2021.acl-long.492/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2021.acl-long.492/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "Document-level Event Extraction via Parallel Prediction Networks - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 11,
+        "paper": "Document-level Event Extraction via Parallel Prediction Networks",
+        "col": "代码或作者资源",
+        "url": "https://github.com/HangYang-NLP/DE-PPN",
+        "result": {
+          "url": "https://github.com/HangYang-NLP/DE-PPN",
+          "http_code": 200,
+          "final_url": "https://github.com/HangYang-NLP/DE-PPN",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - HangYang-NLP/DE-PPN · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 12,
+        "paper": "Multi-Vector Models with Textual Guidance for Fine-Grained Scientific Document Similarity",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2022.naacl-main.331/",
+        "result": {
+          "url": "https://aclanthology.org/2022.naacl-main.331/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2022.naacl-main.331/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "Multi-Vector Models with Textual Guidance for Fine-Grained Scientific Document Similarity - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 12,
+        "paper": "Multi-Vector Models with Textual Guidance for Fine-Grained Scientific Document Similarity",
+        "col": "代码或作者资源",
+        "url": "https://github.com/allenai/aspire",
+        "result": {
+          "url": "https://github.com/allenai/aspire",
+          "http_code": 200,
+          "final_url": "https://github.com/allenai/aspire",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - allenai/aspire: Repo for Aspire - A scientific document similarity model based on matching fine-grained aspects of scientific papers. · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 13,
+        "paper": "How do Language Models Bind Entities in Context?",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2310.17191",
+        "result": {
+          "url": "https://arxiv.org/abs/2310.17191",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2310.17191",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2310.17191] How do Language Models Bind Entities in Context?",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 13,
+        "paper": "How do Language Models Bind Entities in Context?",
+        "col": "代码或作者资源",
+        "url": "https://github.com/jiahai-feng/binding-iclr",
+        "result": {
+          "url": "https://github.com/jiahai-feng/binding-iclr",
+          "http_code": 200,
+          "final_url": "https://github.com/jiahai-feng/binding-iclr",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - jiahai-feng/binding-iclr · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 14,
+        "paper": "PAWS: Paraphrase Adversaries from Word Scrambling",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/N19-1131/",
+        "result": {
+          "url": "https://aclanthology.org/N19-1131/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/N19-1131/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "PAWS: Paraphrase Adversaries from Word Scrambling - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 14,
+        "paper": "PAWS: Paraphrase Adversaries from Word Scrambling",
+        "col": "代码或作者资源",
+        "url": "https://github.com/google-research-datasets/paws",
+        "result": {
+          "url": "https://github.com/google-research-datasets/paws",
+          "http_code": 200,
+          "final_url": "https://github.com/google-research-datasets/paws",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - google-research-datasets/paws: This dataset contains 108,463 human-labeled and 656k noisily labeled pairs that feature the importance of modeling structure, context, and word order informatio",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 15,
+        "paper": "Sentence Smith: Controllable Edits for Evaluating Text Embeddings",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2025.emnlp-main.1343/",
+        "result": {
+          "url": "https://aclanthology.org/2025.emnlp-main.1343/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2025.emnlp-main.1343/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "Sentence Smith: Controllable Edits for Evaluating Text Embeddings - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 15,
+        "paper": "Sentence Smith: Controllable Edits for Evaluating Text Embeddings",
+        "col": "代码或作者资源",
+        "url": "https://github.com/impresso/sentence-smith",
+        "result": {
+          "url": "https://github.com/impresso/sentence-smith",
+          "http_code": 200,
+          "final_url": "https://github.com/impresso/sentence-smith",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - impresso/sentence-smith: Codebase for SentenceSmith · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 16,
+        "paper": "Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2010.02666",
+        "result": {
+          "url": "https://arxiv.org/abs/2010.02666",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2010.02666",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2010.02666] Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 16,
+        "paper": "Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation",
+        "col": "代码或作者资源",
+        "url": "https://github.com/sebastian-hofstaetter/neural-ranking-kd",
+        "result": {
+          "url": "https://github.com/sebastian-hofstaetter/neural-ranking-kd",
+          "http_code": 200,
+          "final_url": "https://github.com/sebastian-hofstaetter/neural-ranking-kd",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - sebastian-hofstaetter/neural-ranking-kd: Improving Efficient Neural Ranking Models with Cross-Architecture Knowledge Distillation · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 17,
+        "paper": "Adaptation of Embedding Models to Financial Filings via LLM Distillation",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2512.08088",
+        "result": {
+          "url": "https://arxiv.org/abs/2512.08088",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2512.08088",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2512.08088] Adaptation of Embedding Models to Financial Filings via LLM Distillation",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 18,
+        "paper": "Addressing investor concerns: a Chinese financial question-answering benchmark with LLM-based evaluation",
+        "col": "论文链接",
+        "url": "https://doi.org/10.1140/epjds/s13688-025-00601-6",
+        "result": {
+          "url": "https://doi.org/10.1140/epjds/s13688-025-00601-6",
+          "http_code": 200,
+          "final_url": "https://link.springer.com/article/10.1140/epjds/s13688-025-00601-6?error=cookies_not_supported&code=7cd2bfd8-ce09-42f2-b1ca-bdebf442651d",
+          "content_type": "text/html; charset=utf-8",
+          "title": "Addressing investor concerns: a Chinese financial question-answering benchmark with LLM-based evaluation | EPJ Data Science | Springer Nature Link",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 18,
+        "paper": "Addressing investor concerns: a Chinese financial question-answering benchmark with LLM-based evaluation",
+        "col": "代码或作者资源",
+        "url": "https://github.com/ygan/CFQA",
+        "result": {
+          "url": "https://github.com/ygan/CFQA",
+          "http_code": 200,
+          "final_url": "https://github.com/ygan/CFQA",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - ygan/CFQA: A Chinese Financial Question-Answering Benchmark. 中文上市公司财报问答数据集。 · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 19,
+        "paper": "Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context",
+        "col": "论文链接",
+        "url": "https://arxiv.org/abs/2510.06182",
+        "result": {
+          "url": "https://arxiv.org/abs/2510.06182",
+          "http_code": 200,
+          "final_url": "https://arxiv.org/abs/2510.06182",
+          "content_type": "text/html; charset=utf-8",
+          "title": "[2510.06182] Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 20,
+        "paper": "FACTA: Structured Fact Alignment for Multi-Hop Retrieval-Augmented Generation",
+        "col": "论文链接",
+        "url": "https://aclanthology.org/2026.findings-aacl.90/",
+        "result": {
+          "url": "https://aclanthology.org/2026.findings-aacl.90/",
+          "http_code": 200,
+          "final_url": "https://aclanthology.org/2026.findings-aacl.90/",
+          "content_type": "text/html; charset=utf-8",
+          "title": "FACTA: Structured Fact Alignment for Multi-Hop Retrieval-Augmented Generation - ACL Anthology",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 21,
+        "paper": "ConFIT: A Robust Knowledge-Guided Contrastive Framework for Financial Extraction",
+        "col": "论文链接",
+        "url": "https://openreview.net/pdf/43a64eec26de5277d6266fce965ee8d3a0b58b2b.pdf",
+        "result": {
+          "url": "https://openreview.net/pdf/43a64eec26de5277d6266fce965ee8d3a0b58b2b.pdf",
+          "http_code": 403,
+          "final_url": "https://openreview.net/pdf/43a64eec26de5277d6266fce965ee8d3a0b58b2b.pdf",
+          "content_type": "text/html",
+          "title": "Error 403 | OpenReview",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 22,
+        "paper": "Training for Compositional Sensitivity Reduces Dense Retrieval Generalization",
+        "col": "论文链接",
+        "url": "https://openreview.net/pdf?id=F5ueiEGP4l",
+        "result": {
+          "url": "https://openreview.net/pdf?id=F5ueiEGP4l",
+          "http_code": 403,
+          "final_url": "https://openreview.net/pdf?id=F5ueiEGP4l",
+          "content_type": "text/html",
+          "title": "Error 403 | OpenReview",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "row": 22,
+        "paper": "Training for Compositional Sensitivity Reduces Dense Retrieval Generalization",
+        "col": "代码或作者资源",
+        "url": "https://anonymous.4open.science/r/limitations-text-retrieval-E711",
+        "result": {
+          "url": "https://anonymous.4open.science/r/limitations-text-retrieval-E711",
+          "http_code": 401,
+          "final_url": "https://anonymous.4open.science/api/repo/limitations-text-retrieval-E711/file/",
+          "content_type": "application/json; charset=utf-8",
+          "title": "",
+          "blocked_by_challenge": false
+        }
+      }
+    ],
+    "extra_url_checks": [
+      {
+        "source": "data_audit",
+        "label": "Figshare DocFEE",
+        "url": "https://doi.org/10.6084/m9.figshare.28632464.v3",
+        "result": {
+          "url": "https://doi.org/10.6084/m9.figshare.28632464.v3",
+          "http_code": 202,
+          "final_url": "https://figshare.com/articles/dataset/_b_DocFEE_A_Document-Level_Chinese_Financial_Event_Extraction_Dataset_b_/28632464/3",
+          "content_type": "text/html; charset=UTF-8",
+          "title": "",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "source": "data_audit",
+        "label": "DISCFinLLMRetrieval.py",
+        "url": "https://github.com/yixuantt/FinMTEB/blob/main/finance_mteb/tasks/Retrieval/zho/DISCFinLLMRetrieval.py",
+        "result": {
+          "url": "https://github.com/yixuantt/FinMTEB/blob/main/finance_mteb/tasks/Retrieval/zho/DISCFinLLMRetrieval.py",
+          "http_code": 200,
+          "final_url": "https://github.com/yixuantt/FinMTEB/blob/main/finance_mteb/tasks/Retrieval/zho/DISCFinLLMRetrieval.py",
+          "content_type": "text/html; charset=utf-8",
+          "title": "FinMTEB/finance_mteb/tasks/Retrieval/zho/DISCFinLLMRetrieval.py at main · yixuantt/FinMTEB · GitHub",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "source": "data_audit",
+        "label": "HF DISCFinLLM-Retrieval",
+        "url": "https://huggingface.co/datasets/FinanceMTEB/DISCFinLLM-Retrieval/tree/00fb9b68b7e204b1fd03a3433ad81cbc6282aa0c",
+        "result": {
+          "url": "https://huggingface.co/datasets/FinanceMTEB/DISCFinLLM-Retrieval/tree/00fb9b68b7e204b1fd03a3433ad81cbc6282aa0c",
+          "http_code": 200,
+          "final_url": "https://huggingface.co/datasets/FinanceMTEB/DISCFinLLM-Retrieval/tree/00fb9b68b7e204b1fd03a3433ad81cbc6282aa0c",
+          "content_type": "text/html; charset=utf-8",
+          "title": "FinanceMTEB/DISCFinLLM-Retrieval at 00fb9b6",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "source": "data_audit",
+        "label": "DISC-FinLLM repo",
+        "url": "https://github.com/FudanDISC/DISC-FinLLM",
+        "result": {
+          "url": "https://github.com/FudanDISC/DISC-FinLLM",
+          "http_code": 200,
+          "final_url": "https://github.com/FudanDISC/DISC-FinLLM",
+          "content_type": "text/html; charset=utf-8",
+          "title": "GitHub - FudanDISC/DISC-FinLLM: DISC-FinLLM，中文金融大语言模型（LLM），旨在为用户提供金融场景下专业、智能、全面的金融咨询服务。DISC-FinLLM, a Chinese financial large language model (LLM) designed to provide users with professional, intellig",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "source": "data_audit",
+        "label": "Fenghuo 2019 PDF",
+        "url": "https://static.cninfo.com.cn/finalpage/2020-04-11/1207482530.PDF",
+        "result": {
+          "url": "https://static.cninfo.com.cn/finalpage/2020-04-11/1207482530.PDF",
+          "http_code": 200,
+          "final_url": "https://static.cninfo.com.cn/finalpage/2020-04-11/1207482530.PDF",
+          "content_type": "application/pdf",
+          "title": "[PDF bytes=323009]",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "source": "data_audit",
+        "label": "Fenghuo 2020 PDF",
+        "url": "https://static.cninfo.com.cn/finalpage/2021-04-09/1209656999.PDF",
+        "result": {
+          "url": "https://static.cninfo.com.cn/finalpage/2021-04-09/1209656999.PDF",
+          "http_code": 200,
+          "final_url": "https://static.cninfo.com.cn/finalpage/2021-04-09/1209656999.PDF",
+          "content_type": "application/pdf",
+          "title": "[PDF bytes=745774]",
+          "blocked_by_challenge": false
+        }
+      },
+      {
+        "source": "data_audit",
+        "label": "Haozhi 2021-046 PDF",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202105141491688439_1.pdf",
+        "result": {
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202105141491688439_1.pdf",
+          "http_code": 200,
+          "final_url": "https://pdf.dfcfw.com/pdf/H2_AN202105141491688439_1.pdf",
+          "content_type": "application/pdf",
+          "title": "[PDF bytes=84780]",
+          "blocked_by_challenge": false
+        }
+      }
+    ]
+  }
+}

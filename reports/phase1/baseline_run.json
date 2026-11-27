@@ -1,0 +1,120 @@
+{
+  "start_utc": "2026-11-26T15:57:33.278727+00:00",
+  "git_base": "17233353d64f3b8cdef3a1bbd83099caad810a45",
+  "sha256": {
+    "data\\benchmarks\\pilot.jsonl": "514ffd41fcffa8b275190767306d9470d68af8a5703700f0bccdacd8236a52f0",
+    "data\\benchmarks\\natural_control.jsonl": "faf9041f09c0947b3f6b2a3ee44f69537630b84386b66037f26bb3cde129a439",
+    "src\\finfact_lab\\baselines.py": "61926ae6251425b165ce420033218cf33ba18e2215a3b6acc8b12759aa88a1cd",
+    "src\\finfact_lab\\benchmark.py": "fd7f5babdd5b4df192364ea2a719d1460eb36e82c737e71f0c1a00cce9e72f27",
+    "src\\finfact_lab\\checks.py": "a98b4d81814210fdc0a3dd2f0c5701369c81aa0b12b79032b6a67b83a93aa3cc",
+    "src\\finfact_lab\\schema.py": "5d2b81cb0caa6ff468f35b784ef7eea437014898224614c3197c9dc3fc282e75",
+    "src\\finfact_lab\\sources.py": "78d9b527b0b83eb5818aa8a524300f076c396e4516372824b9fff048a42a3656",
+    "src\\finfact_lab\\build.py": "1185eaee601a4a402db4e56b33dd79b5d3c2aa8638b7278b3244650419aaf3b1"
+  },
+  "python": "3.12.0",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "device": "cpu",
+  "batch": 1,
+  "train_candidate_rows": 312,
+  "shared_lexical_fit_s": 0.010515100002521649,
+  "common_ids": [
+    "000629805565c363d20b",
+    "000b46244187145a19be",
+    "001bb2eaee41741cc059",
+    "001ee30e3d74538e798b",
+    "0028dfa18199a00ec489",
+    "007c1870fd1a71bf9e8c",
+    "0148bf13cc4db51b974b",
+    "0192d519c1d347e407db",
+    "02a2e3ceb9d8c9aa0c10",
+    "02b9b5926fe726318cdd",
+    "03f67d4c47df59361a13",
+    "1854f7731bbcb0f50bd0",
+    "190ab636ee934be4ae68",
+    "1a300329b416ccb0fa12",
+    "29e3b576fe7160a28bfb"
+  ],
+  "test_max_chars": 113,
+  "costs": {
+    "B00": {
+      "comparisons": 128,
+      "elapsed_scoring_s": 0.011378399999999999,
+      "median_ms": 0.07925,
+      "comparisons_s": 11249.384799268792
+    },
+    "B01": {
+      "comparisons": 128,
+      "elapsed_scoring_s": 0.0086673,
+      "median_ms": 0.06914999999999999,
+      "comparisons_s": 14768.151558155367
+    },
+    "B02": {
+      "comparisons": 128,
+      "elapsed_scoring_s": 0.005228399999999999,
+      "median_ms": 0.03465,
+      "comparisons_s": 24481.67699487415
+    },
+    "B03": {
+      "comparisons": 128,
+      "elapsed_scoring_s": 0.0037115,
+      "median_ms": 0.020249999999999997,
+      "comparisons_s": 34487.40401454937
+    },
+    "B08": {
+      "comparisons": 128,
+      "elapsed_scoring_s": 0.0182839,
+      "median_ms": 0.13535,
+      "comparisons_s": 7000.6946001673605
+    }
+  },
+  "evidence_check": {
+    "unique_source_spans": 440,
+    "unique_source_docs": 286,
+    "selected_docfee_docs": 132,
+    "selected_annual_answers": 308,
+    "cross_split_keys": {},
+    "cross_split_near_docfee": 0,
+    "cross_split_near_annual_answer": 0
+  },
+  "natural": {
+    "original": {
+      "n": 133,
+      "win": 128,
+      "tie": 0,
+      "loss": 5,
+      "accuracy_half_tie": 0.9624060150375939,
+      "strict_win": 0.9624060150375939,
+      "hard_negative_beat_rate": 0.9624060150375939,
+      "mean_margin": 0.09010411878702711
+    },
+    "masked": {
+      "n": 133,
+      "win": 50,
+      "tie": 47,
+      "loss": 36,
+      "accuracy_half_tie": 0.5526315789473685,
+      "strict_win": 0.37593984962406013,
+      "hard_negative_beat_rate": 0.37593984962406013,
+      "mean_margin": -0.0014551328658526522
+    },
+    "year_only": {
+      "n": 133,
+      "win": 133,
+      "tie": 0,
+      "loss": 0,
+      "accuracy_half_tie": 1.0,
+      "strict_win": 1.0,
+      "hard_negative_beat_rate": 1.0,
+      "mean_margin": 0.9924812030075187
+    }
+  },
+  "rule_coverage": {
+    "dev": 52,
+    "test": 76
+  },
+  "result_sha256": {
+    "baseline_results.csv": "9f1a950280dd6dcb38a984a491295a0e3808efb359d642651d808d664a9ca3d9",
+    "pair_scores.csv": "0831dcafcab6df457b1d34e1a9a046a25cc3cf1fb4884125384ed8d4fd66b23a",
+    "year_ablation_pairs.csv": "c0c704da62cecae5b622abf437dfb400a1b350b97661cd07c118ba50e02ec247"
+  }
+}

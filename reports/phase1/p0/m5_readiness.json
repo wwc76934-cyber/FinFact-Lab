@@ -1,0 +1,70 @@
+{
+  "recorded_utc": "2026-11-27T07:18:35.477128+00:00",
+  "scope": "Public checkpoint downloads and P0 dev readiness only.",
+  "B05_B06": {
+    "checkpoint_validation": "All seven BGE-M3 files matched the pinned LFS or git blob identities.",
+    "checkpoint_files": {
+      "pytorch_model.bin": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "colbert_linear.pt": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+      "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "config.json": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad",
+      "special_tokens_map.json": "b1879d702821e753ffe4245048eee415d54a9385",
+      "tokenizer_config.json": "dc69ac559dcba2694012009aaa108c614541789a"
+    },
+    "timing_report": "m5_bge_dev_timing.json",
+    "timing_report_sha256_lf": "70bacfe5ef61f0c080d3be9273629a90a09205551d86932a80daf0272215c6c6",
+    "groups": 16,
+    "cold_load_s": 6.015419300005306,
+    "workload_s": 32.879799899994396,
+    "peak_working_set_gib": 2.6001129150390625,
+    "peak_commit_gib": 3.933948516845703,
+    "max_group_s": 2.6183603999961633,
+    "m6_gpu_latency_trigger": false,
+    "m6_trigger_rule": "Single dev group >300 seconds; document resource-related failures independently."
+  },
+  "B04": {
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "model_safetensors_upstream_sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+    "state": "ranges_complete_assembly_pending",
+    "resume_command": "python scripts/fetch_qwen_cpu.py B04 --seconds 360 --workers 10",
+    "resume_exit_code": 1,
+    "download_outcome": "Bounded resume ended, retained completed ranges",
+    "cache": ".cache/qwen-cpu/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "weight_bytes_total": 1191586416,
+    "ranges_total": 143,
+    "before_this_resume": {
+      "complete_ranges": 57,
+      "complete_bytes": 478150656
+    },
+    "after_this_resume": {
+      "complete_ranges": 90,
+      "complete_bytes": 754974720,
+      "weight_fraction": 0.6335878874268738
+    },
+    "count_method": "Canonical byte-offset files of exactly the expected range size. Interrupted fragments excluded.",
+    "whole_weight_sha256_verified": false,
+    "cpu_inference_measured": false,
+    "m6_disposition": "Latency unevaluated pending a complete, verified weight snapshot.",
+    "ranges_only_followup": {
+      "recorded_utc": "2026-11-27T07:30:31.510006+00:00",
+      "command": "python scripts/fetch_qwen_cpu.py B04 --seconds 240 --workers 10 --ranges-only",
+      "exit_code": 0,
+      "previous": {
+        "complete_ranges": 90,
+        "complete_bytes": 754974720,
+        "weight_fraction": 0.6335878874268738
+      },
+      "current": {
+        "complete_ranges": 143,
+        "complete_bytes": 1191586416,
+        "weight_fraction": 1.0
+      },
+      "new_complete_ranges": 53,
+      "assembled_this_run": false,
+      "whole_file_verification_this_run": false,
+      "next_action": "If ranges are incomplete, continue ranges-only; when authorized, assemble and verify the pinned full weight."
+    }
+  }
+}

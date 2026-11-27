@@ -1,0 +1,127 @@
+{
+  "unique_source_spans": 440,
+  "unique_source_docs": 286,
+  "selected_docfee_docs": 132,
+  "selected_annual_answers": 308,
+  "cross_split_keys": {},
+  "cross_split_near_docfee": 0,
+  "cross_split_near_annual_answer": 0,
+  "rows": 440,
+  "groups": 220,
+  "issuers": 180,
+  "group_splits": {
+    "train": 156,
+    "test": 38,
+    "dev": 26
+  },
+  "categories": {
+    "entity": 44,
+    "numerical": 44,
+    "attribute": 44,
+    "temporal": 44,
+    "compositional": 44
+  },
+  "controls": {
+    "claim_only": {
+      "tie": 26,
+      "loss": 8,
+      "win": 4,
+      "n": 38,
+      "accuracy_half_tie": 0.4473684210526316
+    },
+    "entity_number_set": {
+      "tie": 38,
+      "n": 38,
+      "accuracy_half_tie": 0.5
+    },
+    "normalized_quantity_set": {
+      "tie": 30,
+      "win": 8,
+      "n": 38,
+      "accuracy_half_tie": 0.6052631578947368
+    },
+    "unseen_template": {
+      "tie": 24,
+      "loss": 7,
+      "win": 7,
+      "n": 38,
+      "accuracy_half_tie": 0.5
+    },
+    "record_vs_ledger": {
+      "win": 31,
+      "loss": 7,
+      "n": 38,
+      "accuracy_half_tie": 0.8157894736842105
+    },
+    "ledger_vs_record": {
+      "loss": 33,
+      "win": 5,
+      "n": 38,
+      "accuracy_half_tie": 0.13157894736842105
+    },
+    "record_vs_holdout": {
+      "loss": 33,
+      "win": 5,
+      "n": 38,
+      "accuracy_half_tie": 0.13157894736842105
+    },
+    "holdout_vs_record": {
+      "win": 29,
+      "loss": 9,
+      "n": 38,
+      "accuracy_half_tie": 0.7631578947368421
+    }
+  },
+  "claim_only_row_accuracy": 0.4868421052631579,
+  "claim_only_by_category": {
+    "attribute": {
+      "tie": 5,
+      "n": 5,
+      "accuracy_half_tie": 0.5
+    },
+    "numerical": {
+      "loss": 6,
+      "win": 2,
+      "n": 8,
+      "accuracy_half_tie": 0.25
+    },
+    "compositional": {
+      "tie": 5,
+      "n": 5,
+      "accuracy_half_tie": 0.5
+    },
+    "temporal": {
+      "tie": 8,
+      "n": 8,
+      "accuracy_half_tie": 0.5
+    },
+    "entity": {
+      "tie": 8,
+      "loss": 2,
+      "win": 2,
+      "n": 12,
+      "accuracy_half_tie": 0.5
+    }
+  },
+  "natural": {
+    "metric": {
+      "win": 128,
+      "loss": 5,
+      "n": 133,
+      "accuracy_half_tie": 0.9624060150375939
+    },
+    "issuers": 39
+  },
+  "surface_by_label": {
+    "equivalent": {
+      "mean_chars": 68.72272727272727,
+      "mean_numbers": 4.627272727272727,
+      "mean_punctuation": 5.109090909090909
+    },
+    "non_equivalent": {
+      "mean_chars": 68.71818181818182,
+      "mean_numbers": 4.618181818181818,
+      "mean_punctuation": 5.109090909090909
+    }
+  }
+}

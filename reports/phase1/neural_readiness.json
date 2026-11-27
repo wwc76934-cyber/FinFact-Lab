@@ -1,0 +1,39 @@
+{
+  "observed_utc": "2026-11-26T16:18:43.873224+00:00",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "ancillary_file_ids": {
+    "colbert_linear.pt": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+    "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "config.json": "e6eda1c72da8f9dc30fdd9b69c73d35af3b7a7ad",
+    "special_tokens_map.json": "b1879d702821e753ffe4245048eee415d54a9385",
+    "tokenizer_config.json": "dc69ac559dcba2694012009aaa108c614541789a"
+  },
+  "torch": "2.6.0+cpu",
+  "transformers": "4.53.3",
+  "cuda_available": false,
+  "expected_backbone_bytes": 2271145830,
+  "complete_range_bytes": 394264576,
+  "complete_ranges": 47,
+  "total_ranges": 271,
+  "complete_backbone": false,
+  "colbert_head_shapes": {
+    "weight": [
+      1024,
+      1024
+    ],
+    "bias": [
+      1024
+    ]
+  },
+  "tokenized_texts": 45,
+  "visible_tokens": 1915,
+  "max_tokens": 66,
+  "truncated_inputs": 0,
+  "backbone_forwards": 0,
+  "neural_scores": null,
+  "neural_inference_latency_ms": null,
+  "neural_throughput": null,
+  "stop_reason": "Full checkpoint transfer did not complete within the bounded download stage; complete byte ranges persisted",
+  "runner_sha256": "3de70ce5e9db5b5dddd287761e05040812408e7364efb4a86a80f248cc7f8390"
+}
